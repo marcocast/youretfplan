@@ -221,6 +221,20 @@ GROUPS = {
             "es": "Calculadora: lo que metiste, lo que vale hoy, el impuesto al vender el ETF y lo que te queda, en euros. Tramos del ahorro, traspasos, pérdidas y Modelo 720, explicado fácil.",
         },
     ),
+    "bonds": scenario(
+        "bonds.html",
+        {"en": "/government-bonds-or-etf/", "it": "/it/btp-o-etf/", "es": "/es/letras-del-tesoro-o-etf/"},
+        {
+            "en": "Government bonds or ETFs? Calculator: what each leaves you | Your ETF Plan",
+            "it": "BTP o ETF? Calcolatore: cosa ti resta dopo le tasse (12,5% e 26%) | Your ETF Plan",
+            "es": "¿Letras del Tesoro o ETF? Calculadora: lo que te queda tras impuestos | Your ETF Plan",
+        },
+        {
+            "en": "Calculator: your money in government bonds or in a world ETF, for the years you pick, in euros and in today's money. When each one makes sense, and the bond risk few people mention.",
+            "it": "Calcolatore: i tuoi soldi in BTP o in un ETF mondiale, per gli anni che scegli, in euro e dopo le tasse (12,5% e 26%, bollo). Quando conviene l'uno o l'altro, il rischio dei BTP lunghi, ISEE ed eredità.",
+            "es": "Calculadora: tu dinero en Letras del Tesoro y bonos o en un ETF mundial, para los años que elijas, en euros y después de impuestos. Cuándo conviene cada uno, cómo comprar Letras y cómo tributan.",
+        },
+    ),
     "learn": scenario(
         "learn.html",
         {"en": "/what-is-an-etf/", "it": "/it/cosa-sono-gli-etf/", "es": "/es/que-es-un-etf/"},
@@ -348,7 +362,7 @@ FOOTER_SITE = (
 # readers get a next step and search engines can reach every page from every page.
 DISC = '<p class="disclaimer" data-t="disc"></p>'
 SITUATIONS = ["bank", "buy", "inherit", "own", "let", "retire"]
-GUIDE_PAGES = ["learn", "first", "fund", "crash", "monthly", "tax"]
+GUIDE_PAGES = ["learn", "first", "fund", "crash", "monthly", "tax", "bonds"]
 LINK_LABELS = {
     "bank": {"en": "Money in the bank or in ETFs?", "it": "Soldi in banca o in ETF?", "es": "¿Dinero en el banco o en ETF?"},
     "buy": {"en": "Buy your home, or rent and invest in ETFs?", "it": "Comprare casa, o stare in affitto e investire in ETF?", "es": "¿Comprar casa, o alquilar e invertir en ETF?"},
@@ -361,6 +375,7 @@ LINK_LABELS = {
     "fund": {"en": "ETF or the bank's fund?", "it": "ETF o il fondo della banca?", "es": "¿ETF o el fondo del banco?"},
     "crash": {"en": "When markets fall", "it": "Quando la borsa crolla", "es": "Cuando la bolsa cae"},
     "monthly": {"en": "How much to invest in ETFs each month", "it": "Quanto investire in ETF ogni mese", "es": "Cuánto invertir en ETF cada mes"},
+    "bonds": {"en": "Government bonds or ETFs?", "it": "BTP o ETF?", "es": "¿Letras del Tesoro o ETF?"},
     "tax": {"en": "ETF taxes: what you pay when you sell", "it": "Tasse sugli ETF: quanto paghi quando vendi", "es": "Impuestos de los ETF: lo que pagas al vender"},
 }
 LINK_HEADS = {
