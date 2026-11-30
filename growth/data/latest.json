@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T15:53:15+00:00",
+ "generated_at": "2026-11-30T19:11:48+00:00",
  "range": {
   "from": "2026-10-26",
   "to": "2026-11-30"
@@ -57,22 +57,32 @@
    "pages": [
     {
      "requestPath": "/",
-     "pageviews": 5,
-     "visits": 5
+     "pageviews": 7,
+     "visits": 7
+    },
+    {
+     "requestPath": "/buy-to-let-vs-etf/",
+     "pageviews": 1,
+     "visits": 0
     }
    ],
    "referrers": [
     {
      "refererHost": "",
-     "pageviews": 5,
-     "visits": 5
+     "pageviews": 7,
+     "visits": 7
+    },
+    {
+     "refererHost": "www.youretfplan.com",
+     "pageviews": 1,
+     "visits": 0
     }
    ],
    "countries": [
     {
      "countryName": "FR",
-     "pageviews": 3,
-     "visits": 3
+     "pageviews": 6,
+     "visits": 5
     },
     {
      "countryName": "US",
@@ -88,8 +98,8 @@
    "devices": [
     {
      "deviceType": "tablet",
-     "pageviews": 3,
-     "visits": 3
+     "pageviews": 6,
+     "visits": 5
     },
     {
      "deviceType": "desktop",
@@ -425,20 +435,49 @@
     "bottom": 0,
     "feedback": 0,
     "share": 0
+   },
+   {
+    "day": "2026-11-30",
+    "view": 1,
+    "hook": 0,
+    "plan": 0,
+    "calc_seen": 0,
+    "active": 1,
+    "explore": 0,
+    "start_seen": 0,
+    "faq": 0,
+    "bottom": 0,
+    "feedback": 0,
+    "share": 0,
+    "sc_let_view": 1
    }
   ],
   "last_7_days_breakdown": [
    {
     "step": "view",
     "lang": "en",
-    "device": "desktop",
+    "device": "mobile",
     "source": "direct",
+    "n": 2
+   },
+   {
+    "step": "active",
+    "lang": "en",
+    "device": "mobile",
+    "source": "direct",
+    "n": 1
+   },
+   {
+    "step": "sc_let_view",
+    "lang": "en",
+    "device": "mobile",
+    "source": "internal",
     "n": 1
    },
    {
     "step": "view",
     "lang": "en",
-    "device": "mobile",
+    "device": "desktop",
     "source": "direct",
     "n": 1
    }
@@ -450,7 +489,7 @@
    },
    {
     "month": "2026-11",
-    "active_user_days": 16
+    "active_user_days": 17
    }
   ]
  },
