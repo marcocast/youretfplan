@@ -133,3 +133,15 @@ One dated entry per daily growth session. Newest at the bottom.
   - Sitemap lastmod 2026-11-23 for all pages (they all changed today), so Google recrawls.
 - **Needs Marco:** Search Console access for the export (steps in the report), or at least a screenshot/number of Pages → indexed and Performance → impressions.
 - **Watch next week:** sc_*_view coming from internal clicks on the new link block; any google referrer; whether `search_console` appears in latest.json. If Search Console shows few indexed pages, the next weeks go to indexing, not new pages.
+
+## 2026-11-30 (weekly session)
+- **Data:** latest.json was from 29 Nov 15:33 UTC (under 30 h, no errors). Triggered a fresh export by hand ([run 46376760644](https://github.com/marcocast/youretfplan/actions/runs/46376760644)): 2026-11-30 07:50 UTC, no errors. Search Console still "not configured" (no `GSC_SA_JSON` secret).
+- **Active users (sum of daily uniques):** last 7 days (23-29 Nov) **0**; week before (16-22 Nov) **0**; November total 16; October 12. Pace needed: ~329/day (~2,300/week) for the 304 days to 30 Sep 2027. Third week in a row near zero.
+- **Funnel (7 days):** 2 main-page views (25 Nov, 29 Nov), EN direct, no scroll: bot-like. No hook, calc_seen or active; 0 sc_*_view. Biggest drop can't be read: no real visitors.
+- **Traffic (Web Analytics, 7 days):** 5 visits, all `/`, no referrer (FR 3 tablet, US, CA). 0 from Google for the second week. A web search for `site:youretfplan.com` (not Google) returns nothing: the site may barely be indexed, one month after launch and with no links from other sites.
+- **Feedback:** no new votes or comments (total 2 👍, 1 👎).
+- **sc_retire:** 0 views. No /it/pensionati/ proposal.
+- **Changed:**
+  - [PR #11](https://github.com/marcocast/youretfplan/pull/11) merged (ce56712): new guide **"Government bonds or ETFs?"** at `/government-bonds-or-etf/`, `/it/btp-o-etf/`, `/es/letras-del-tesoro-o-etf/`. Amount + years calculator after tax (IT: BTP 4% gross, 12.5% yearly, bollo; ETF 26% at sale. ES: Letras/bonos 3.5%, base del ahorro yearly vs at sale. EN before tax), ETF 5-9% range, today's money, under 5 years answers with the Time rule. Which one when, the 2022 bond fall (FTSE Russell: IT 7-10y −19.9%, 20y+ −36.6%), using both, FAQs (IT: 12.5% vs 26%, ISEE up to 50k and inheritance exemption; ES: how to buy Letras, how they're taxed). Home card + link block. Why: next roadmap item, real searches in IT and ES, a calculator, and useful for retirees. Sources in the PR.
+- **Needs Marco:** (1) Search Console: Pages → how many indexed, Performance → impressions (or add the `GSC_SA_JSON` secret). (2) Bing Webmaster Tools: sign in with the same Google account and "Import from Google Search Console" (2 minutes, no cost): Bing also feeds DuckDuckGo, Ecosia and the AI search tools.
+- **Watch next week:** any search source; sc_bonds_view/active; whether Bing starts sending visits if Marco adds it. If Search Console shows few pages indexed, stop adding pages and work on indexing (Request indexing on the top pages, fix whatever the Pages report says).
