@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T19:11:48+00:00",
+ "generated_at": "2026-12-01T22:55:21+00:00",
  "range": {
-  "from": "2026-10-26",
-  "to": "2026-11-30"
+  "from": "2026-10-27",
+  "to": "2026-12-01"
  },
  "errors": [],
  "web_analytics": {
@@ -51,14 +51,19 @@
     "date": "2026-11-25",
     "pageviews": 20,
     "visits": 20
+   },
+   {
+    "date": "2026-12-01",
+    "pageviews": 10,
+    "visits": 10
    }
   ],
   "last_7_days": {
    "pages": [
     {
      "requestPath": "/",
-     "pageviews": 7,
-     "visits": 7
+     "pageviews": 11,
+     "visits": 11
     },
     {
      "requestPath": "/buy-to-let-vs-etf/",
@@ -69,8 +74,8 @@
    "referrers": [
     {
      "refererHost": "",
-     "pageviews": 7,
-     "visits": 7
+     "pageviews": 11,
+     "visits": 11
     },
     {
      "refererHost": "www.youretfplan.com",
@@ -86,8 +91,8 @@
     },
     {
      "countryName": "US",
-     "pageviews": 1,
-     "visits": 1
+     "pageviews": 5,
+     "visits": 5
     },
     {
      "countryName": "CA",
@@ -97,14 +102,14 @@
    ],
    "devices": [
     {
+     "deviceType": "desktop",
+     "pageviews": 6,
+     "visits": 6
+    },
+    {
      "deviceType": "tablet",
      "pageviews": 6,
      "visits": 5
-    },
-    {
-     "deviceType": "desktop",
-     "pageviews": 2,
-     "visits": 2
     }
    ]
   }
@@ -450,9 +455,30 @@
     "feedback": 0,
     "share": 0,
     "sc_let_view": 1
+   },
+   {
+    "day": "2026-12-01",
+    "view": 2,
+    "hook": 0,
+    "plan": 0,
+    "calc_seen": 1,
+    "active": 0,
+    "explore": 0,
+    "start_seen": 1,
+    "faq": 0,
+    "bottom": 1,
+    "feedback": 0,
+    "share": 0
    }
   ],
   "last_7_days_breakdown": [
+   {
+    "step": "view",
+    "lang": "en",
+    "device": "desktop",
+    "source": "direct",
+    "n": 3
+   },
    {
     "step": "view",
     "lang": "en",
@@ -468,17 +494,17 @@
     "n": 1
    },
    {
+    "step": "calc_seen",
+    "lang": "en",
+    "device": "desktop",
+    "source": "direct",
+    "n": 1
+   },
+   {
     "step": "sc_let_view",
     "lang": "en",
     "device": "mobile",
     "source": "internal",
-    "n": 1
-   },
-   {
-    "step": "view",
-    "lang": "en",
-    "device": "desktop",
-    "source": "direct",
     "n": 1
    }
   ],
