@@ -363,7 +363,7 @@ details > div p:last-child{margin:0}
     </div>
     <details class="assume">
       <summary id="billSum">¿Cómo salen los 404&nbsp;€ del alquiler? Mira la cuenta</summary>
-      <div class="bill" id="bill"><p class="row"><span>Alquiler que cobras</span><span>700&nbsp;€</span></p><p class="row"><span>Meses vacío (medio mes al año de media)</span><span>−29&nbsp;€</span></p><p class="row"><span>Impuestos sobre el alquiler (15&nbsp;%)</span><span>−101&nbsp;€</span></p><p class="row"><span>Gastos del piso: IBI, comunidad, arreglos (1&nbsp;% del valor al año)</span><span>−167&nbsp;€</span></p><p class="row tot"><span>Te queda</span><span>404&nbsp;€</span></p><p class="note">Casi todos cuentan solo alquiler menos impuestos. Pero los meses vacío y los gastos llegan, solo que no cada mes: un inquilino que se va, una caldera que cambiar. Si tus números son distintos, cámbialos en los detalles de arriba.</p></div>
+      <div class="bill" id="bill"><p class="row"><span>Alquiler que cobras</span><span>700&nbsp;€</span></p><p class="row"><span>Meses vacíos (medio mes al año de media)</span><span>−29&nbsp;€</span></p><p class="row"><span>Impuestos sobre el alquiler (15&nbsp;%)</span><span>−101&nbsp;€</span></p><p class="row"><span>Gastos del piso: IBI, comunidad, arreglos (1&nbsp;% del valor al año)</span><span>−167&nbsp;€</span></p><p class="row tot"><span>Te queda</span><span>404&nbsp;€</span></p><p class="note">Casi todos cuentan solo alquiler menos impuestos. Pero los meses vacío y los gastos llegan, solo que no cada mes: un inquilino que se va, una caldera que cambiar. Si tus números son distintos, cámbialos en los detalles de arriba.</p></div>
     </details>
     <details class="assume seemore">
       <summary data-t="moreSum">¿Quieres ver más? Cómo hacemos la cuenta, y qué pasa si sacas más o menos</summary>
@@ -525,7 +525,7 @@ details > div p:last-child{margin:0}
       incRent:v=>`<b>${v}</b><span>a month if you <b>keep renting</b>: the rent, minus tax, house costs and empty months</span>`,
       billH:(v)=>`How do we get ${v} from the rent? See the math`,
       bRent:'Rent you get',
-      bEmpty:(n)=>`Empty months (${n==='0.5'?'half a month':n+' months'} a year on average)`,
+      bEmpty:(n)=>`Empty months (${n==='0.5'?'half a month':n==='1'?'1 month':n+' months'} a year on average)`,
       bTax:(p)=>`Tax on the rent (${p})`,
       bCost:(p)=>`House costs: property tax, building fees, repairs (${p} of the value a year)`,
       bLeft:'What’s left',
@@ -595,7 +595,7 @@ details > div p:last-child{margin:0}
       incRent:v=>`<b>${v}</b><span>al mese se <b>continui ad affittarla</b>: l’affitto, meno tasse, spese della casa e mesi vuoti</span>`,
       billH:(v)=>`Come escono i ${v} dell’affitto? Guarda il conto`,
       bRent:'Affitto che prendi',
-      bEmpty:(n)=>`Mesi vuoti (${n==='0,5'?'mezzo mese':n+' mesi'} all’anno in media)`,
+      bEmpty:(n)=>`Mesi vuoti (${n==='0,5'?'mezzo mese':n==='1'?'1 mese':n+' mesi'} all’anno in media)`,
       bTax:(p)=>`Tasse sull’affitto (${p})`,
       bCost:(p)=>`Spese della casa: IMU, condominio, lavori (${p} del valore all’anno)`,
       bLeft:'Ti restano',
@@ -665,7 +665,7 @@ details > div p:last-child{margin:0}
       incRent:v=>`<b>${v}</b><span>al mes si <b>sigues alquilando</b>: el alquiler, menos impuestos, gastos del piso y meses vacío</span>`,
       billH:(v)=>`¿Cómo salen los ${v} del alquiler? Mira la cuenta`,
       bRent:'Alquiler que cobras',
-      bEmpty:(n)=>`Meses vacío (${n==='0,5'?'medio mes':n+' meses'} al año de media)`,
+      bEmpty:(n)=>`Meses vacíos (${n==='0,5'?'medio mes':n==='1'?'1 mes':n+' meses'} al año de media)`,
       bTax:(p)=>`Impuestos sobre el alquiler (${p})`,
       bCost:(p)=>`Gastos del piso: IBI, comunidad, arreglos (${p} del valor al año)`,
       bLeft:'Te queda',
