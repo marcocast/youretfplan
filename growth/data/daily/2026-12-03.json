@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T04:03:30+00:00",
+ "generated_at": "2026-12-03T07:18:57+00:00",
  "range": {
   "from": "2026-10-29",
   "to": "2026-12-03"
@@ -56,6 +56,11 @@
     "date": "2026-12-01",
     "pageviews": 10,
     "visits": 10
+   },
+   {
+    "date": "2026-12-03",
+    "pageviews": 10,
+    "visits": 0
    }
   ],
   "last_7_days": {
@@ -67,6 +72,16 @@
     },
     {
      "requestPath": "/it/pensione-affitto-o-etf/",
+     "pageviews": 3,
+     "visits": 0
+    },
+    {
+     "requestPath": "/buy-vs-rent-etf/",
+     "pageviews": 1,
+     "visits": 1
+    },
+    {
+     "requestPath": "/it/",
      "pageviews": 1,
      "visits": 0
     },
@@ -84,12 +99,12 @@
    "referrers": [
     {
      "refererHost": "",
-     "pageviews": 9,
-     "visits": 9
+     "pageviews": 10,
+     "visits": 10
     },
     {
      "refererHost": "www.youretfplan.com",
-     "pageviews": 3,
+     "pageviews": 6,
      "visits": 0
     }
    ],
@@ -105,6 +120,16 @@
      "visits": 5
     },
     {
+     "countryName": "ES",
+     "pageviews": 3,
+     "visits": 0
+    },
+    {
+     "countryName": "VN",
+     "pageviews": 1,
+     "visits": 1
+    },
+    {
      "countryName": "CA",
      "pageviews": 1,
      "visits": 1
@@ -113,12 +138,12 @@
    "devices": [
     {
      "deviceType": "desktop",
-     "pageviews": 6,
-     "visits": 6
+     "pageviews": 7,
+     "visits": 7
     },
     {
      "deviceType": "tablet",
-     "pageviews": 3,
+     "pageviews": 6,
      "visits": 2
     },
     {
@@ -500,6 +525,23 @@
     "share": 0,
     "sc_retire_active": 1,
     "sc_retire_view": 1
+   },
+   {
+    "day": "2026-12-03",
+    "view": 1,
+    "hook": 0,
+    "plan": 0,
+    "calc_seen": 0,
+    "active": 1,
+    "explore": 0,
+    "start_seen": 0,
+    "faq": 0,
+    "bottom": 0,
+    "feedback": 0,
+    "share": 0,
+    "sc_buy_view": 1,
+    "sc_retire_active": 1,
+    "sc_retire_view": 1
    }
   ],
   "last_7_days_breakdown": [
@@ -509,6 +551,20 @@
     "device": "desktop",
     "source": "direct",
     "n": 3
+   },
+   {
+    "step": "active",
+    "lang": "it",
+    "device": "mobile",
+    "source": "internal",
+    "n": 2
+   },
+   {
+    "step": "sc_retire_active",
+    "lang": "it",
+    "device": "mobile",
+    "source": "internal",
+    "n": 2
    },
    {
     "step": "view",
@@ -525,14 +581,14 @@
     "n": 1
    },
    {
-    "step": "active",
-    "lang": "it",
-    "device": "mobile",
-    "source": "internal",
+    "step": "calc_seen",
+    "lang": "en",
+    "device": "desktop",
+    "source": "direct",
     "n": 1
    },
    {
-    "step": "calc_seen",
+    "step": "sc_buy_view",
     "lang": "en",
     "device": "desktop",
     "source": "direct",
@@ -546,15 +602,22 @@
     "n": 1
    },
    {
-    "step": "sc_retire_active",
-    "lang": "it",
+    "step": "sc_retire_view",
+    "lang": "en",
     "device": "mobile",
     "source": "internal",
     "n": 1
    },
    {
     "step": "sc_retire_view",
-    "lang": "en",
+    "lang": "it",
+    "device": "mobile",
+    "source": "internal",
+    "n": 1
+   },
+   {
+    "step": "view",
+    "lang": "it",
     "device": "mobile",
     "source": "internal",
     "n": 1
@@ -571,7 +634,7 @@
    },
    {
     "month": "2026-12",
-    "active_user_days": 1
+    "active_user_days": 2
    }
   ]
  },
