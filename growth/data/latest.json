@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T02:27:53+00:00",
+ "generated_at": "2026-12-03T04:03:30+00:00",
  "range": {
-  "from": "2026-10-28",
-  "to": "2026-12-02"
+  "from": "2026-10-29",
+  "to": "2026-12-03"
  },
  "errors": [],
  "web_analytics": {
@@ -62,8 +62,18 @@
    "pages": [
     {
      "requestPath": "/",
-     "pageviews": 11,
-     "visits": 11
+     "pageviews": 9,
+     "visits": 9
+    },
+    {
+     "requestPath": "/it/pensione-affitto-o-etf/",
+     "pageviews": 1,
+     "visits": 0
+    },
+    {
+     "requestPath": "/retired-rental-or-etf/",
+     "pageviews": 1,
+     "visits": 0
     },
     {
      "requestPath": "/buy-to-let-vs-etf/",
@@ -74,12 +84,12 @@
    "referrers": [
     {
      "refererHost": "",
-     "pageviews": 11,
-     "visits": 11
+     "pageviews": 9,
+     "visits": 9
     },
     {
      "refererHost": "www.youretfplan.com",
-     "pageviews": 1,
+     "pageviews": 3,
      "visits": 0
     }
    ],
@@ -87,7 +97,7 @@
     {
      "countryName": "FR",
      "pageviews": 6,
-     "visits": 5
+     "visits": 3
     },
     {
      "countryName": "US",
@@ -108,8 +118,13 @@
     },
     {
      "deviceType": "tablet",
-     "pageviews": 6,
-     "visits": 5
+     "pageviews": 3,
+     "visits": 2
+    },
+    {
+     "deviceType": "mobile",
+     "pageviews": 3,
+     "visits": 1
     }
    ]
   }
@@ -469,6 +484,22 @@
     "bottom": 1,
     "feedback": 0,
     "share": 0
+   },
+   {
+    "day": "2026-12-02",
+    "view": 1,
+    "hook": 0,
+    "plan": 0,
+    "calc_seen": 0,
+    "active": 1,
+    "explore": 0,
+    "start_seen": 0,
+    "faq": 0,
+    "bottom": 0,
+    "feedback": 0,
+    "share": 0,
+    "sc_retire_active": 1,
+    "sc_retire_view": 1
    }
   ],
   "last_7_days_breakdown": [
@@ -494,6 +525,13 @@
     "n": 1
    },
    {
+    "step": "active",
+    "lang": "it",
+    "device": "mobile",
+    "source": "internal",
+    "n": 1
+   },
+   {
     "step": "calc_seen",
     "lang": "en",
     "device": "desktop",
@@ -502,6 +540,20 @@
    },
    {
     "step": "sc_let_view",
+    "lang": "en",
+    "device": "mobile",
+    "source": "internal",
+    "n": 1
+   },
+   {
+    "step": "sc_retire_active",
+    "lang": "it",
+    "device": "mobile",
+    "source": "internal",
+    "n": 1
+   },
+   {
+    "step": "sc_retire_view",
     "lang": "en",
     "device": "mobile",
     "source": "internal",
@@ -516,6 +568,10 @@
    {
     "month": "2026-11",
     "active_user_days": 17
+   },
+   {
+    "month": "2026-12",
+    "active_user_days": 1
    }
   ]
  },
