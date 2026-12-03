@@ -216,6 +216,23 @@ details > div p:last-child{margin:0}
 .seemore{border-style:solid;border-color:var(--ink)}
 .seemore > div > .assume{background:var(--surface)}
 .howcalc{margin:0;background:var(--bg);border:2px dashed var(--ink);border-radius:14px;padding:12px 14px;font-size:.95rem}
+.calc2{display:grid;gap:18px}
+.params{gap:14px}
+.grp{font-size:1.08rem;margin:4px 0 -4px;padding-top:14px;border-top:2px dashed var(--line)}
+.grp.first{border-top:0;padding-top:0}
+.result .answer{gap:12px}
+.answer .bill{background:var(--surface)}
+.answer .bars .lab small{display:block}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--surface);color:var(--ink);text-decoration:none;border-top:2px solid var(--ink);padding:10px 16px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -4px 0 rgba(0,0,0,.06)}
+.sticky span{display:flex;flex-direction:column;line-height:1.15}
+.sticky small{font-size:.78rem;color:var(--muted);font-weight:700}
+.sticky b{font-family:var(--display);font-size:1.3rem}
+.sticky .go{font-weight:800;color:var(--accent);font-size:.9rem;text-align:right}
+@media (min-width:900px){
+  .calc2{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;width:min(1120px,calc(100vw - 32px));margin-inline:calc((100% - min(1120px,100vw - 32px))/2)}
+  .result{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;padding:0 6px 6px 0}
+  .sticky{display:none!important}
+}
 </style>
 <script type="application/ld+json">
 [
@@ -343,8 +360,10 @@ details > div p:last-child{margin:0}
     <p data-t="painEnd">Alla fine sei un po’ ostaggio della tua stessa casa. Non deve per forza essere così: qui sotto vedi l’altra strada, con i tuoi numeri.</p>
   </section>
 
-  <section class="card" id="calc" aria-labelledby="h-calc">
+  <section class="calc2" id="calc" aria-labelledby="h-calc">
+  <div class="card params">
     <h2 id="h-calc" data-t="calcH">I tuoi numeri</h2>
+    <h3 class="grp first" data-t="gHouse">La casa</h3>
     <div class="ctrl">
       <div class="ctrl-head"><label for="hvalue" data-t="lValue">Quanto vale oggi la casa</label><span class="ctrl-val num" id="hvalue-out">200.000&nbsp;€</span></div>
       <input type="range" id="hvalue" min="30000" max="2000000" step="5000" value="200000">
@@ -354,83 +373,81 @@ details > div p:last-child{margin:0}
       <input type="range" id="hrent" min="0" max="5000" step="25" value="700">
       <p class="note" data-t="hrentNote">Al mese, prima delle tasse.</p>
     </div>
-
-    <div class="answer" aria-live="polite">
-      <h3 data-t="ansH">La risposta</h3>
-      <div class="income ans" id="ans"><div><b>363&nbsp;€</b><span>al mese ti restano oggi con l’affitto, tolte tasse e spese</span></div><div><b>414&nbsp;€</b><span>al mese se la vendi e metti i soldi in ETF tranquilli. E i tuoi 192.000&nbsp;€ restano lì, interi.</span></div></div>
-      <p data-t="ansWhat">E in più: niente inquilini, e i soldi li prendi quando vuoi. ETF tranquilli vuol dire: 60 euro su 100 in titoli di Stato, 40 in azioni di aziende di tutto il mondo.</p>
-      <p class="note" id="crash">Da sapere: in un anno brutto i soldi scendono, anche di 29.000&nbsp;€, per un po’. Poi, in media, risalgono. Per questo si tengono 1 o 2 anni di soldi da parte sul conto.</p>
+    <h3 class="grp" data-t="gRent">Quanto ti lascia davvero l’affitto</h3>
+    <div class="ctrl">
+      <div class="ctrl-head"><label for="empty" data-t="lEmpty">Mesi senza affitto all’anno</label><span class="ctrl-val num" id="empty-out">0,5</span></div>
+      <input type="range" id="empty" min="0" max="6" step="0.5" value="0.5">
+    </div>
+    <div class="ctrl">
+      <div class="ctrl-head"><label for="ocost" data-t="lOcost">Costi annui del proprietario</label><span class="ctrl-val num" id="ocost-out">1%</span></div>
+      <input type="range" id="ocost" min="0" max="3" step="0.1" value="1">
+      <p class="note"><span data-t="ocostNote">Manutenzione, assicurazione, IMU, condominio, in % del valore.</span> <b id="ocost-eur">Con i tuoi numeri: 2.000&nbsp;€ all’anno.</b></p>
+    </div>
+    <div class="ctrl">
+      <div class="ctrl-head"><label for="rtax" data-t="lRtax">Tasse sull’affitto</label><span class="ctrl-val num" id="rtax-out">21%</span></div>
+      <input type="range" id="rtax" min="0" max="45" step="1" value="21">
+      <p class="note" data-t="rtaxNote">Con la cedolare secca: 21%, oppure 10% a canone concordato.</p>
+    </div>
+    <h3 class="grp" data-t="pickH">Quanto prendi ogni mese dagli ETF</h3>
+    <div class="pick" id="pick" role="group" data-ta="pickH" aria-label="Quanto prendi ogni mese dagli ETF">
+      <button type="button" data-pick="less" aria-pressed="false"><b>Meno: 260&nbsp;€ al mese</b><span>Il capitale cresce: tra 10 anni circa 213.222&nbsp;€</span></button>
+      <button type="button" data-pick="keep" aria-pressed="true"><b>Il giusto: 414&nbsp;€ al mese</b><span>Il capitale resta intero: tra 10 anni circa 192.000&nbsp;€. Te lo consigliamo noi.</span></button>
+      <button type="button" data-pick="more" aria-pressed="false"><b>Di più: 615&nbsp;€ al mese</b><span>Il capitale scende piano: tra 10 anni circa 164.203&nbsp;€ (a quel ritmo durano circa 43 anni)</span></button>
+    </div>
+    <p class="note" data-t="pickNote">Cifre già tolte le tasse, in euro di oggi, media dei primi 10 anni.</p>
+    <h3 class="grp" data-t="gSell">Se la vendi</h3>
+    <div class="ctrl">
+      <div class="ctrl-head"><label for="scost" data-t="lScost">Costi di vendita</label><span class="ctrl-val num" id="scost-out">4%</span></div>
+      <input type="range" id="scost" min="0" max="10" step="0.5" value="4">
+    </div>
+    <div class="ctrl">
+      <div class="ctrl-head"><label for="gtax" data-t="lGtax">Tasse sul guadagno quando vendi</label><span class="ctrl-val num" id="gtax-out">0%</span></div>
+      <input type="range" id="gtax" min="0" max="30" step="1" value="0">
+      <p class="note" data-t="gtaxNote">In Italia 0% se ce l’hai da più di 5 anni o se l’hai ereditata; altrimenti 26% sul guadagno.</p>
+    </div>
+    <div id="paid-wrap" hidden="">
+    <div class="ctrl">
+      <div class="ctrl-head"><label for="paid" data-t="lPaid">Quanto l’hai pagata</label><span class="ctrl-val num" id="paid-out">100.000&nbsp;€</span></div>
+      <input type="range" id="paid" min="0" max="2000000" step="5000" value="100000">
+    </div>
     </div>
     <details class="assume">
-      <summary id="billSum">Come escono i 363&nbsp;€ dell’affitto? Guarda il conto</summary>
-      <div class="bill" id="bill"><p class="row"><span>Affitto che prendi</span><span>700&nbsp;€</span></p><p class="row"><span>Mesi vuoti (mezzo mese all’anno in media)</span><span>−29&nbsp;€</span></p><p class="row"><span>Tasse sull’affitto (21%)</span><span>−141&nbsp;€</span></p><p class="row"><span>Spese della casa: IMU, condominio, lavori (1% del valore all’anno)</span><span>−167&nbsp;€</span></p><p class="row tot"><span>Ti restano</span><span>363&nbsp;€</span></p><p class="note">Di solito si conta solo affitto meno tasse. Ma i mesi vuoti e le spese arrivano, solo non ogni mese: l’inquilino che se ne va, la caldaia da cambiare. Se i tuoi numeri sono diversi, cambiali nei dettagli qui sopra.</p></div>
-    </details>
-    <details class="assume seemore">
-      <summary data-t="moreSum">Vuoi vedere di più? Come facciamo il conto, e cosa succede se prendi di più o di meno</summary>
+      <summary data-t="gMore">Altre ipotesi</summary>
       <div>
-        <div class="ctrl">
-          <div class="ctrl-head"><label for="hyears" data-t="lYears">Vedi come va tra</label><span class="ctrl-val num" id="hyears-out">10 anni</span></div>
-          <input type="range" id="hyears" min="3" max="30" step="1" value="10">
-        </div>
+    <div class="ctrl">
+      <div class="ctrl-head"><label for="hyears" data-t="lYears">Vedi come va tra</label><span class="ctrl-val num" id="hyears-out">10 anni</span></div>
+      <input type="range" id="hyears" min="3" max="30" step="1" value="10">
+    </div>
+    <div class="ctrl">
+      <div class="ctrl-head"><label for="hgrow" data-t="lHgrow">Crescita del valore della casa all’anno</label><span class="ctrl-val num" id="hgrow-out">2%</span></div>
+      <input type="range" id="hgrow" min="-2" max="6" step="0.5" value="2">
+    </div>
+    <div class="ctrl">
+      <div class="ctrl-head"><label for="mix" data-t="lMix">Quanto in azioni (noi diciamo 40%)</label><span class="ctrl-val num" id="mix-out">40%</span></div>
+      <input type="range" id="mix" min="0" max="100" step="10" value="40">
+      <p class="note" id="mix-note">40% azioni e 60% obbligazioni. Rendimento atteso circa 4,9% l’anno in media, non garantito. Più azioni rendono di più ma vanno su e giù di più.</p>
+    </div>
         <p class="howcalc" id="howcalc"><b>Quanto puoi prelevare te lo diciamo noi.</b> Prendiamo un mix tranquillo: 40% azioni e 60% obbligazioni, che in media rende circa 4,9% l’anno. Tolti l’aumento dei prezzi e il bollo, restano circa 2,69% l’anno: è quello che puoi prendere senza mangiarti il capitale. Sui tuoi 192.000&nbsp;€ fanno circa <b>430&nbsp;€ al mese</b> prima delle tasse, che salgono ogni anno con i prezzi.</p>
-        <p class="pick-h" data-t="pickH">Se vuoi, scegli tu quanto prendere:</p>
-        <div class="pick" id="pick" role="group" data-ta="pickH" aria-label="Se vuoi, scegli tu quanto prendere:">
-          <button type="button" data-pick="less" aria-pressed="false"><b>Meno: 260&nbsp;€ al mese</b><span>Il capitale cresce: tra 10 anni circa 213.222&nbsp;€</span></button>
-          <button type="button" data-pick="keep" aria-pressed="true"><b>Il giusto: 414&nbsp;€ al mese</b><span>Il capitale resta intero: tra 10 anni circa 192.000&nbsp;€. Te lo consigliamo noi.</span></button>
-          <button type="button" data-pick="more" aria-pressed="false"><b>Di più: 615&nbsp;€ al mese</b><span>Il capitale scende piano: tra 10 anni circa 164.203&nbsp;€ (a quel ritmo durano circa 43 anni)</span></button>
-        </div>
-        <p class="note" data-t="pickNote">Cifre già tolte le tasse, in euro di oggi, media dei primi 10 anni.</p>
-        <p class="res-head" id="h-head">Tra 10 anni, quanto ti resta, in euro di oggi:</p>
-        <div class="bars" aria-live="polite">
-          <div class="bar"><span class="lab" data-t="bHouse">Continui ad affittarla <small>il valore della casa (non venduta)</small></span><span class="val num" id="v-house">200.000&nbsp;€</span><div class="track"><div class="fill" id="f-house" style="background: var(--coral); width: 95.2%;"></div></div></div>
-          <div class="bar"><span class="lab" data-t="bPort">La vendi e investi in ETF <small>il capitale che ti resta, dopo aver prelevato ogni mese</small></span><span class="val num" id="v-port">192.000&nbsp;€</span><div class="track"><div class="fill" id="f-port" style="background: var(--etf); width: 91.4%;"></div></div></div>
-        </div>
-        <p class="verdict" id="verdict">Il capitale resta intero: dopo 10 anni hai ancora circa <b class="gain">192.000&nbsp;€</b> in ETF, in euro di oggi, e intanto ogni mese ti sei preso la tua entrata. In media: negli anni brutti scende, poi risale.</p>
-        <details class="assume">
-          <summary data-t="assumeH">Vendita, costi e ipotesi (tocca per cambiarle)</summary>
-          <div>
-            <div class="ctrl">
-              <div class="ctrl-head"><label for="mix" data-t="lMix">Quanto in azioni (noi diciamo 40%)</label><span class="ctrl-val num" id="mix-out">40%</span></div>
-              <input type="range" id="mix" min="0" max="100" step="10" value="40">
-              <p class="note" id="mix-note">40% azioni e 60% obbligazioni. Rendimento atteso circa 4,9% l’anno in media, non garantito. Più azioni rendono di più ma vanno su e giù di più.</p>
-            </div>
-            <div class="ctrl">
-              <div class="ctrl-head"><label for="paid" data-t="lPaid">Quanto l’hai pagata</label><span class="ctrl-val num" id="paid-out">100.000&nbsp;€</span></div>
-              <input type="range" id="paid" min="0" max="2000000" step="5000" value="100000">
-            </div>
-            <div class="ctrl">
-              <div class="ctrl-head"><label for="gtax" data-t="lGtax">Tasse sul guadagno quando vendi</label><span class="ctrl-val num" id="gtax-out">0%</span></div>
-              <input type="range" id="gtax" min="0" max="30" step="1" value="0">
-              <p class="note" data-t="gtaxNote">In Italia 0% se ce l’hai da più di 5 anni o se l’hai ereditata; altrimenti 26% sul guadagno.</p>
-            </div>
-            <div class="ctrl">
-              <div class="ctrl-head"><label for="scost" data-t="lScost">Costi di vendita</label><span class="ctrl-val num" id="scost-out">4%</span></div>
-              <input type="range" id="scost" min="0" max="10" step="0.5" value="4">
-            </div>
-            <div class="ctrl">
-              <div class="ctrl-head"><label for="ocost" data-t="lOcost">Costi annui del proprietario</label><span class="ctrl-val num" id="ocost-out">1%</span></div>
-              <input type="range" id="ocost" min="0" max="3" step="0.1" value="1">
-              <p class="note" data-t="ocostNote">Manutenzione, assicurazione, IMU, condominio, in % del valore.</p>
-            </div>
-            <div class="ctrl">
-              <div class="ctrl-head"><label for="rtax" data-t="lRtax">Tasse sull’affitto</label><span class="ctrl-val num" id="rtax-out">21%</span></div>
-              <input type="range" id="rtax" min="0" max="45" step="1" value="21">
-              <p class="note" data-t="rtaxNote">Con la cedolare secca: 21%, oppure 10% a canone concordato.</p>
-            </div>
-            <div class="ctrl">
-              <div class="ctrl-head"><label for="empty" data-t="lEmpty">Mesi senza affitto all’anno</label><span class="ctrl-val num" id="empty-out">0,5</span></div>
-              <input type="range" id="empty" min="0" max="6" step="0.5" value="0.5">
-            </div>
-            <div class="ctrl">
-              <div class="ctrl-head"><label for="hgrow" data-t="lHgrow">Crescita del valore della casa all’anno</label><span class="ctrl-val num" id="hgrow-out">2%</span></div>
-              <input type="range" id="hgrow" min="-2" max="6" step="0.5" value="2">
-            </div>
-          </div>
-        </details>
         <p class="note" data-t="calcNote">Azioni 7% e obbligazioni 3,5% l’anno in media, prezzi +2% l’anno. L’affitto cresce con i prezzi. Stime per capire, non una promessa.</p>
       </div>
     </details>
+  </div>
+  <div class="result">
+    <div class="answer" id="answer" aria-live="polite">
+      <h3 data-t="ansH">La risposta</h3>
+      <div class="income ans" id="ans"><div><b>363&nbsp;€</b><span>al mese ti restano oggi con l’affitto, tolte tasse e spese</span></div><div><b>414&nbsp;€</b><span>al mese se la vendi e metti i soldi in ETF tranquilli. E i tuoi 192.000&nbsp;€ restano lì, interi.</span></div></div>
+      <p data-t="ansWhat">E in più: niente inquilini, e i soldi li prendi quando vuoi. ETF tranquilli vuol dire: 60 euro su 100 in titoli di Stato, 40 in azioni di aziende di tutto il mondo.</p>
+      <div class="bill" id="bill"><h4>Il conto dell’affitto, al mese</h4><p class="row"><span>Affitto che prendi</span><span>700&nbsp;€</span></p><p class="row"><span>Mesi vuoti (mezzo mese all’anno in media)</span><span>−29&nbsp;€</span></p><p class="row"><span>Tasse sull’affitto (21%)</span><span>−141&nbsp;€</span></p><p class="row"><span>Spese della casa: IMU, condominio, lavori (1% del valore all’anno)</span><span>−167&nbsp;€</span></p><p class="row tot"><span>Ti restano</span><span>363&nbsp;€</span></p><p class="note">Di solito si conta solo affitto meno tasse. Ma i mesi vuoti e le spese arrivano, solo non ogni mese: l’inquilino che se ne va, la caldaia da cambiare. Se i tuoi numeri sono diversi, cambiali nei tuoi numeri.</p></div>
+      <p class="res-head" id="h-head">Tra 10 anni, quanto ti resta, in euro di oggi:</p>
+      <div class="bars">
+        <div class="bar"><span class="lab" data-t="bHouse">Continui ad affittarla <small>il valore della casa (non venduta)</small></span><span class="val num" id="v-house">200.000&nbsp;€</span><div class="track"><div class="fill" id="f-house" style="background: var(--coral); width: 95.2%;"></div></div></div>
+        <div class="bar"><span class="lab" data-t="bPort">La vendi e investi in ETF <small>il capitale che ti resta, dopo aver prelevato ogni mese</small></span><span class="val num" id="v-port">192.000&nbsp;€</span><div class="track"><div class="fill" id="f-port" style="background: var(--etf); width: 91.4%;"></div></div></div>
+      </div>
+      <p class="note" id="crash">Da sapere: in un anno brutto i soldi scendono, anche di 29.000&nbsp;€, per un po’. Poi, in media, risalgono. Per questo si tengono 1 o 2 anni di soldi da parte sul conto.</p>
+    </div>
+  </div>
   </section>
+  <a class="sticky" id="sticky" href="#answer" hidden=""><span><small data-t="stRent">Affitto</small><b class="num" id="st-rent">363&nbsp;€</b></span><span><small data-t="stEtf">ETF tranquilli</small><b class="num" id="st-etf">414&nbsp;€</b></span><span class="go" data-t="stGo">Vedi la risposta ↓</span></a>
 
   <section aria-labelledby="h-why">
     <h2 id="h-why" data-t="whyH">Perché non tutto in azioni</h2>
@@ -529,10 +546,13 @@ details > div p:last-child{margin:0}
       bTax:(p)=>`Tax on the rent (${p})`,
       bCost:(p)=>`House costs: property tax, building fees, repairs (${p} of the value a year)`,
       bLeft:'What’s left',
-      billNote:'Most people only count rent minus tax. But empty months and costs do come, just not every month: a tenant who leaves, a boiler to replace. If your numbers are different, change them in the details above.',
+      billNote:'Most people only count rent minus tax. But empty months and costs do come, just not every month: a tenant who leaves, a boiler to replace. If your numbers are different, change them in your numbers.',
       incPort:v=>`<b>${v}</b><span>a month if you <b>sell and invest in ETFs</b>, after tax on the gains</span>`,
       howCalc:(r,k,p,m)=>`<b>We tell you how much you can take out.</b> We use a calm mix: 40% shares and 60% bonds, which on average returns about ${r} a year. Take away rising prices and there’s about ${k} a year left: that’s what you can take without eating into your capital. On your ${p} that’s about <b>${m} a month</b> before tax, going up every year with prices.`,
-      pickH:'If you want, pick how much to take:',
+      pickH:'How much you take from the ETFs each month',
+      gHouse:'Your house', gRent:'What the rent really leaves you', gSell:'If you sell', gMore:'Other assumptions', ocostEur:v=>`On your numbers: ${v} a year.`, stRent:'Rent', stEtf:'Calm ETFs', stGo:'See the answer ↓', billT:'The rent bill, a month',
+      ansEtfL:(v,y,e)=>`<b>${v}</b><span>a month if you sell and put the money in calm ETFs. You take a bit less, so the money grows: about ${e} in ${y} years.</span>`,
+      ansEtfM:(v,y,e,n)=>`<b>${v}</b><span>a month if you sell and put the money in calm ETFs. The money goes down slowly: about ${e} left in ${y} years${n}.</span>`,
       pLess:(m,y,v)=>`<b>Less: ${m} a month</b><span>Your capital grows: in ${y} years about ${v}</span>`,
       pKeep:(m,y,v)=>`<b>Just right: ${m} a month</b><span>Your capital stays whole: in ${y} years about ${v}. This is what we suggest.</span>`,
       pMore:(m,y,v,g)=>`<b>More: ${m} a month</b><span>Your capital goes down slowly: in ${y} years about ${v}${g}</span>`,
@@ -599,10 +619,13 @@ details > div p:last-child{margin:0}
       bTax:(p)=>`Tasse sull’affitto (${p})`,
       bCost:(p)=>`Spese della casa: IMU, condominio, lavori (${p} del valore all’anno)`,
       bLeft:'Ti restano',
-      billNote:'Di solito si conta solo affitto meno tasse. Ma i mesi vuoti e le spese arrivano, solo non ogni mese: l’inquilino che se ne va, la caldaia da cambiare. Se i tuoi numeri sono diversi, cambiali nei dettagli qui sopra.',
+      billNote:'Di solito si conta solo affitto meno tasse. Ma i mesi vuoti e le spese arrivano, solo non ogni mese: l’inquilino che se ne va, la caldaia da cambiare. Se i tuoi numeri sono diversi, cambiali nei tuoi numeri.',
       incPort:v=>`<b>${v}</b><span>al mese se la <b>vendi e investi in ETF</b>, tolte le tasse sui guadagni</span>`,
       howCalc:(r,k,p,m)=>`<b>Quanto puoi prelevare te lo diciamo noi.</b> Prendiamo un mix tranquillo: 40% azioni e 60% obbligazioni, che in media rende circa ${r} l’anno. Tolti l’aumento dei prezzi e il bollo, restano circa ${k} l’anno: è quello che puoi prendere senza mangiarti il capitale. Sui tuoi ${p} fanno circa <b>${m} al mese</b> prima delle tasse, che salgono ogni anno con i prezzi.`,
-      pickH:'Se vuoi, scegli tu quanto prendere:',
+      pickH:'Quanto prendi ogni mese dagli ETF',
+      gHouse:'La casa', gRent:'Quanto ti lascia davvero l’affitto', gSell:'Se la vendi', gMore:'Altre ipotesi', ocostEur:v=>`Con i tuoi numeri: ${v} all’anno.`, stRent:'Affitto', stEtf:'ETF tranquilli', stGo:'Vedi la risposta ↓', billT:'Il conto dell’affitto, al mese',
+      ansEtfL:(v,y,e)=>`<b>${v}</b><span>al mese se la vendi e metti i soldi in ETF tranquilli. Prendi un po’ meno, così i soldi crescono: tra ${y} anni circa ${e}.</span>`,
+      ansEtfM:(v,y,e,n)=>`<b>${v}</b><span>al mese se la vendi e metti i soldi in ETF tranquilli. I soldi scendono piano: tra ${y} anni ne restano circa ${e}${n}.</span>`,
       pLess:(m,y,v)=>`<b>Meno: ${m} al mese</b><span>Il capitale cresce: tra ${y} anni circa ${v}</span>`,
       pKeep:(m,y,v)=>`<b>Il giusto: ${m} al mese</b><span>Il capitale resta intero: tra ${y} anni circa ${v}. Te lo consigliamo noi.</span>`,
       pMore:(m,y,v,g)=>`<b>Di più: ${m} al mese</b><span>Il capitale scende piano: tra ${y} anni circa ${v}${g}</span>`,
@@ -669,10 +692,13 @@ details > div p:last-child{margin:0}
       bTax:(p)=>`Impuestos sobre el alquiler (${p})`,
       bCost:(p)=>`Gastos del piso: IBI, comunidad, arreglos (${p} del valor al año)`,
       bLeft:'Te queda',
-      billNote:'Casi todos cuentan solo alquiler menos impuestos. Pero los meses vacío y los gastos llegan, solo que no cada mes: un inquilino que se va, una caldera que cambiar. Si tus números son distintos, cámbialos en los detalles de arriba.',
+      billNote:'Casi todos cuentan solo alquiler menos impuestos. Pero los meses vacíos y los gastos llegan, solo que no cada mes: un inquilino que se va, una caldera que cambiar. Si tus números son distintos, cámbialos en tus números.',
       incPort:v=>`<b>${v}</b><span>al mes si lo <b>vendes e inviertes en ETF</b>, quitando los impuestos sobre la ganancia</span>`,
       howCalc:(r,k,p,m)=>`<b>Cuánto puedes sacar te lo decimos nosotros.</b> Usamos una mezcla tranquila: 40% acciones y 60% bonos, que de media rinde un ${r} al año. Quitando la subida de precios, queda un ${k} al año: es lo que puedes sacar sin comerte el capital. Sobre tus ${p} son unos <b>${m} al mes</b> antes de impuestos, que suben cada año con los precios.`,
-      pickH:'Si quieres, elige tú cuánto sacar:',
+      pickH:'Cuánto sacas cada mes de los ETF',
+      gHouse:'El piso', gRent:'Lo que te deja de verdad el alquiler', gSell:'Si lo vendes', gMore:'Otras hipótesis', ocostEur:v=>`Con tus números: ${v} al año.`, stRent:'Alquiler', stEtf:'ETF tranquilos', stGo:'Ver la respuesta ↓', billT:'La cuenta del alquiler, al mes',
+      ansEtfL:(v,y,e)=>`<b>${v}</b><span>al mes si lo vendes y pones el dinero en ETF tranquilos. Sacas un poco menos, así el dinero crece: dentro de ${y} años, unos ${e}.</span>`,
+      ansEtfM:(v,y,e,n)=>`<b>${v}</b><span>al mes si lo vendes y pones el dinero en ETF tranquilos. El dinero baja despacio: dentro de ${y} años quedan unos ${e}${n}.</span>`,
       pLess:(m,y,v)=>`<b>Menos: ${m} al mes</b><span>El capital crece: dentro de ${y} años unos ${v}</span>`,
       pKeep:(m,y,v)=>`<b>Lo justo: ${m} al mes</b><span>El capital se queda entero: dentro de ${y} años unos ${v}. Es lo que te recomendamos.</span>`,
       pMore:(m,y,v,g)=>`<b>Más: ${m} al mes</b><span>El capital baja poco a poco: dentro de ${y} años unos ${v}${g}</span>`,
@@ -764,20 +790,20 @@ details > div p:last-child{margin:0}
     $('hvalue-out').textContent=fmt(V0); $('hrent-out').textContent=fmt(R0); $('hyears-out').textContent=L.years(Y);
     $('mix-out').textContent=pct(s); $('mix-note').textContent=L.mixNote(pct(s),pct(1-s),pct(r));
     $('paid-out').textContent=fmt(paid); $('gtax-out').textContent=pct(gt); $('scost-out').textContent=pct(sc);
-    $('ocost-out').textContent=pct(oc); $('rtax-out').textContent=pct(tax); $('empty-out').textContent=String(emptyM).replace('.',L.locale==='en-IE'?'.':','); $('hgrow-out').textContent=pct(g);
+    $('ocost-out').textContent=pct(oc); $('ocost-eur').textContent=L.ocostEur(fmt(V0*oc)); $('paid-wrap').hidden=!(gt>0); $('rtax-out').textContent=pct(tax); $('empty-out').textContent=String(emptyM).replace('.',L.locale==='en-IE'?'.':','); $('hgrow-out').textContent=pct(g);
     $('howcalc').innerHTML=L.howCalc(pct(r),pct(keep),fmt(P0),fmt(keep*P0/12));
     document.querySelectorAll('#pick button').forEach(b=>{const k=b.dataset.pick, o=RUNS[k];
       b.innerHTML=k==='less'?L.pLess(fmt(o.month),Y,fmt(o.end)):k==='keep'?L.pKeep(fmt(o.month),Y,fmt(o.end)):L.pMore(fmt(o.month),Y,fmt(o.end),o.lasts!==null?L.moreGone(o.lasts):'');
       b.setAttribute('aria-pressed',k===PICK)});
     const nr=Math.max(0,rentSum/120), num=v=>String(v).replace('.',L.locale==='en-IE'?'.':',');
-    $('ans').innerHTML='<div>'+L.ansRent(fmt(nr))+'</div><div>'+L.ansEtf(fmt(RUNS.keep.month),fmt(P0))+'</div>';
-    $('billSum').textContent=L.billH(fmt(nr));
-    $('bill').innerHTML='<p class="row"><span>'+L.bRent+'</span><span>'+fmt(R0)+'</span></p><p class="row"><span>'+L.bEmpty(num(emptyM))+'</span><span>−'+fmt(bEmpty/120)+'</span></p><p class="row"><span>'+L.bTax(pct(tax))+'</span><span>−'+fmt(bTax/120)+'</span></p><p class="row"><span>'+L.bCost(pct(oc))+'</span><span>−'+fmt(bCost/120)+'</span></p><p class="row tot"><span>'+L.bLeft+'</span><span>'+fmt(nr)+'</span></p><p class="note">'+L.billNote+'</p>';
+    const etfTxt=PICK==='less'?L.ansEtfL(fmt(base.month),Y,fmt(base.end)):PICK==='more'?L.ansEtfM(fmt(base.month),Y,fmt(base.end),base.lasts!==null?L.moreGone(base.lasts):''):L.ansEtf(fmt(base.month),fmt(P0));
+    $('ans').innerHTML='<div>'+L.ansRent(fmt(nr))+'</div><div>'+etfTxt+'</div>';
+    $('st-rent').textContent=fmt(nr); $('st-etf').textContent=fmt(base.month);
+    $('bill').innerHTML='<h4>'+L.billT+'</h4><p class="row"><span>'+L.bRent+'</span><span>'+fmt(R0)+'</span></p><p class="row"><span>'+L.bEmpty(num(emptyM))+'</span><span>−'+fmt(bEmpty/120)+'</span></p><p class="row"><span>'+L.bTax(pct(tax))+'</span><span>−'+fmt(bTax/120)+'</span></p><p class="row"><span>'+L.bCost(pct(oc))+'</span><span>−'+fmt(bCost/120)+'</span></p><p class="row tot"><span>'+L.bLeft+'</span><span>'+fmt(nr)+'</span></p><p class="note">'+L.billNote+'</p>';
     $('h-head').textContent=L.hHead(Y);
     $('v-house').textContent=fmt(houseEnd); $('v-port').textContent=fmt(base.end);
     const top=Math.max(houseEnd,base.end,1)*1.05;
     $('f-house').style.width=Math.max(1,houseEnd/top*100).toFixed(1)+'%'; $('f-port').style.width=Math.max(1,base.end/top*100).toFixed(1)+'%';
-    $('verdict').innerHTML=PICK==='less'?L.vUp(Y,fmt(base.end),fmt(P0)):PICK==='more'?L.vDown(Y,fmt(base.end),fmt(P0)):L.vOk(Y,fmt(base.end));
     $('crash').textContent=L.crash(fmt(Math.round(P0*0.15/1000)*1000));
   }
 
@@ -785,7 +811,7 @@ details > div p:last-child{margin:0}
     L=T[lang];
     document.documentElement.lang=lang;
     if(!FIXED)document.title=L.title;
-    const nf=new Intl.NumberFormat(L.locale,{style:'currency',currency:'EUR',maximumFractionDigits:0});
+    const nf=new Intl.NumberFormat(L.locale,{style:'currency',currency:'EUR',maximumFractionDigits:0,useGrouping:'always'});
     const pf=new Intl.NumberFormat(L.locale,{style:'percent',minimumFractionDigits:0,maximumFractionDigits:2});
     fmt=v=>nf.format(Math.round(v)); pct=v=>pf.format(v);
     document.querySelectorAll('[data-t]').forEach(el=>{el.innerHTML=L[el.dataset.t]});
@@ -804,6 +830,12 @@ details > div p:last-child{margin:0}
   INPUTS.forEach(id=>$(id).addEventListener('input',render));
   document.querySelectorAll('#pick button').forEach(b=>b.addEventListener('click',()=>{PICK=b.dataset.pick;render()}));
 
+  // Phone: while you change numbers in the left part, a bar at the bottom keeps the two answers in sight.
+  if('IntersectionObserver' in window){
+    let pIn=false,aIn=false;const upd=()=>{$('sticky').hidden=!(pIn&&!aIn)};
+    new IntersectionObserver(e=>{pIn=e[0].isIntersecting;upd()}).observe(document.querySelector('.params'));
+    new IntersectionObserver(e=>{aIn=e[0].isIntersecting;upd()},{threshold:0.35}).observe($('answer'));
+  }
   // Anonymous usage (see worker/index.js): only on youretfplan.com, not in the build pre-render.
   const TRACK=!!FIXED&&!navigator.webdriver;
   const sent=new Set();
