@@ -1,17 +1,12 @@
 {
- "generated_at": "2026-12-03T07:18:57+00:00",
+ "generated_at": "2026-12-04T05:24:56+00:00",
  "range": {
-  "from": "2026-10-29",
-  "to": "2026-12-03"
+  "from": "2026-10-30",
+  "to": "2026-12-04"
  },
  "errors": [],
  "web_analytics": {
   "by_day": [
-   {
-    "date": "2026-10-29",
-    "pageviews": 70,
-    "visits": 30
-   },
    {
     "date": "2026-10-30",
     "pageviews": 160,
@@ -67,8 +62,8 @@
    "pages": [
     {
      "requestPath": "/",
-     "pageviews": 9,
-     "visits": 9
+     "pageviews": 10,
+     "visits": 10
     },
     {
      "requestPath": "/it/pensione-affitto-o-etf/",
@@ -99,8 +94,8 @@
    "referrers": [
     {
      "refererHost": "",
-     "pageviews": 10,
-     "visits": 10
+     "pageviews": 11,
+     "visits": 11
     },
     {
      "refererHost": "www.youretfplan.com",
@@ -116,8 +111,8 @@
     },
     {
      "countryName": "US",
-     "pageviews": 5,
-     "visits": 5
+     "pageviews": 6,
+     "visits": 6
     },
     {
      "countryName": "ES",
@@ -138,8 +133,8 @@
    "devices": [
     {
      "deviceType": "desktop",
-     "pageviews": 7,
-     "visits": 7
+     "pageviews": 8,
+     "visits": 8
     },
     {
      "deviceType": "tablet",
@@ -157,20 +152,6 @@
  "funnel": {
   "note": "Counts are unique visitors per day per step. Monthly figures sum daily uniques, so a person active on 3 days counts 3 times.",
   "by_day": [
-   {
-    "day": "2026-10-29",
-    "view": 16,
-    "hook": 0,
-    "plan": 0,
-    "calc_seen": 15,
-    "active": 3,
-    "explore": 4,
-    "start_seen": 8,
-    "faq": 3,
-    "bottom": 7,
-    "feedback": 2,
-    "share": 0
-   },
    {
     "day": "2026-10-30",
     "view": 19,
