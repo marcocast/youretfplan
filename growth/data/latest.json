@@ -1,17 +1,12 @@
 {
- "generated_at": "2026-12-04T14:50:11+00:00",
+ "generated_at": "2026-12-05T13:33:02+00:00",
  "range": {
-  "from": "2026-10-30",
-  "to": "2026-12-04"
+  "from": "2026-10-31",
+  "to": "2026-12-05"
  },
  "errors": [],
  "web_analytics": {
   "by_day": [
-   {
-    "date": "2026-10-30",
-    "pageviews": 160,
-    "visits": 30
-   },
    {
     "date": "2026-10-31",
     "pageviews": 10,
@@ -71,12 +66,17 @@
      "visits": 0
     },
     {
+     "requestPath": "/it/",
+     "pageviews": 2,
+     "visits": 0
+    },
+    {
      "requestPath": "/buy-vs-rent-etf/",
      "pageviews": 1,
      "visits": 1
     },
     {
-     "requestPath": "/it/",
+     "requestPath": "/it/come-comprare-etf/",
      "pageviews": 1,
      "visits": 0
     },
@@ -99,14 +99,14 @@
     },
     {
      "refererHost": "www.youretfplan.com",
-     "pageviews": 6,
+     "pageviews": 8,
      "visits": 0
     }
    ],
    "countries": [
     {
      "countryName": "FR",
-     "pageviews": 6,
+     "pageviews": 8,
      "visits": 3
     },
     {
@@ -143,7 +143,7 @@
     },
     {
      "deviceType": "mobile",
-     "pageviews": 3,
+     "pageviews": 5,
      "visits": 1
     }
    ]
@@ -152,36 +152,6 @@
  "funnel": {
   "note": "Counts are unique visitors per day per step. Monthly figures sum daily uniques, so a person active on 3 days counts 3 times.",
   "by_day": [
-   {
-    "day": "2026-10-30",
-    "view": 19,
-    "hook": 7,
-    "plan": 6,
-    "calc_seen": 10,
-    "active": 8,
-    "explore": 4,
-    "start_seen": 14,
-    "faq": 1,
-    "bottom": 3,
-    "feedback": 0,
-    "share": 0,
-    "sc_bank_active": 2,
-    "sc_bank_view": 2,
-    "sc_buy_active": 2,
-    "sc_buy_view": 2,
-    "sc_first_active": 1,
-    "sc_first_view": 1,
-    "sc_fund_active": 1,
-    "sc_fund_view": 1,
-    "sc_inherit_active": 3,
-    "sc_inherit_view": 4,
-    "sc_learn_active": 1,
-    "sc_learn_view": 1,
-    "sc_let_active": 1,
-    "sc_let_view": 1,
-    "sc_own_active": 3,
-    "sc_own_view": 3
-   },
    {
     "day": "2026-10-31",
     "view": 9,
@@ -523,6 +493,21 @@
     "sc_buy_view": 1,
     "sc_retire_active": 1,
     "sc_retire_view": 1
+   },
+   {
+    "day": "2026-12-04",
+    "view": 1,
+    "hook": 0,
+    "plan": 0,
+    "calc_seen": 0,
+    "active": 0,
+    "explore": 0,
+    "start_seen": 0,
+    "faq": 0,
+    "bottom": 0,
+    "feedback": 0,
+    "share": 0,
+    "sc_first_view": 1
    }
   ],
   "last_7_days_breakdown": [
@@ -555,6 +540,13 @@
     "n": 2
    },
    {
+    "step": "view",
+    "lang": "it",
+    "device": "mobile",
+    "source": "internal",
+    "n": 2
+   },
+   {
     "step": "active",
     "lang": "en",
     "device": "mobile",
@@ -576,6 +568,13 @@
     "n": 1
    },
    {
+    "step": "sc_first_view",
+    "lang": "it",
+    "device": "mobile",
+    "source": "internal",
+    "n": 1
+   },
+   {
     "step": "sc_let_view",
     "lang": "en",
     "device": "mobile",
@@ -591,13 +590,6 @@
    },
    {
     "step": "sc_retire_view",
-    "lang": "it",
-    "device": "mobile",
-    "source": "internal",
-    "n": 1
-   },
-   {
-    "step": "view",
     "lang": "it",
     "device": "mobile",
     "source": "internal",
