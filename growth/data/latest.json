@@ -1,17 +1,12 @@
 {
- "generated_at": "2026-12-06T15:39:38+00:00",
+ "generated_at": "2026-12-07T15:52:37+00:00",
  "range": {
-  "from": "2026-11-01",
-  "to": "2026-12-06"
+  "from": "2026-11-02",
+  "to": "2026-12-07"
  },
  "errors": [],
  "web_analytics": {
   "by_day": [
-   {
-    "date": "2026-11-01",
-    "pageviews": 200,
-    "visits": 60
-   },
    {
     "date": "2026-11-03",
     "pageviews": 10,
@@ -52,8 +47,8 @@
    "pages": [
     {
      "requestPath": "/",
-     "pageviews": 9,
-     "visits": 9
+     "pageviews": 8,
+     "visits": 8
     },
     {
      "requestPath": "/it/pensione-affitto-o-etf/",
@@ -89,8 +84,8 @@
    "referrers": [
     {
      "refererHost": "",
-     "pageviews": 10,
-     "visits": 10
+     "pageviews": 9,
+     "visits": 9
     },
     {
      "refererHost": "www.youretfplan.com",
@@ -106,8 +101,8 @@
     },
     {
      "countryName": "US",
-     "pageviews": 6,
-     "visits": 6
+     "pageviews": 5,
+     "visits": 5
     },
     {
      "countryName": "ES",
@@ -123,8 +118,8 @@
    "devices": [
     {
      "deviceType": "desktop",
-     "pageviews": 7,
-     "visits": 7
+     "pageviews": 6,
+     "visits": 6
     },
     {
      "deviceType": "tablet",
@@ -142,36 +137,6 @@
  "funnel": {
   "note": "Counts are unique visitors per day per step. Monthly figures sum daily uniques, so a person active on 3 days counts 3 times.",
   "by_day": [
-   {
-    "day": "2026-11-01",
-    "view": 31,
-    "hook": 3,
-    "plan": 4,
-    "calc_seen": 9,
-    "active": 9,
-    "explore": 1,
-    "start_seen": 25,
-    "faq": 2,
-    "bottom": 7,
-    "feedback": 0,
-    "share": 0,
-    "sc_bank_active": 2,
-    "sc_bank_view": 4,
-    "sc_buy_active": 2,
-    "sc_buy_view": 2,
-    "sc_first_view": 2,
-    "sc_fund_active": 1,
-    "sc_fund_view": 2,
-    "sc_inherit_active": 1,
-    "sc_inherit_view": 4,
-    "sc_learn_view": 2,
-    "sc_let_active": 2,
-    "sc_let_view": 3,
-    "sc_own_active": 5,
-    "sc_own_view": 7,
-    "sc_retire_active": 5,
-    "sc_retire_view": 5
-   },
    {
     "day": "2026-11-02",
     "view": 6,
@@ -483,13 +448,6 @@
   ],
   "last_7_days_breakdown": [
    {
-    "step": "view",
-    "lang": "en",
-    "device": "desktop",
-    "source": "direct",
-    "n": 3
-   },
-   {
     "step": "active",
     "lang": "it",
     "device": "mobile",
@@ -501,6 +459,13 @@
     "lang": "it",
     "device": "mobile",
     "source": "internal",
+    "n": 2
+   },
+   {
+    "step": "view",
+    "lang": "en",
+    "device": "desktop",
+    "source": "direct",
     "n": 2
    },
    {
