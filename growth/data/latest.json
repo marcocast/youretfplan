@@ -1,17 +1,12 @@
 {
- "generated_at": "2026-12-08T18:24:53+00:00",
+ "generated_at": "2026-12-09T18:08:27+00:00",
  "range": {
-  "from": "2026-11-03",
-  "to": "2026-12-08"
+  "from": "2026-11-04",
+  "to": "2026-12-09"
  },
  "errors": [],
  "web_analytics": {
   "by_day": [
-   {
-    "date": "2026-11-03",
-    "pageviews": 10,
-    "visits": 0
-   },
    {
     "date": "2026-11-04",
     "pageviews": 10,
@@ -47,8 +42,8 @@
    "pages": [
     {
      "requestPath": "/",
-     "pageviews": 6,
-     "visits": 6
+     "pageviews": 4,
+     "visits": 4
     },
     {
      "requestPath": "/it/pensione-affitto-o-etf/",
@@ -84,20 +79,15 @@
     },
     {
      "refererHost": "",
-     "pageviews": 7,
-     "visits": 7
+     "pageviews": 5,
+     "visits": 5
     }
    ],
    "countries": [
     {
      "countryName": "FR",
-     "pageviews": 5,
-     "visits": 1
-    },
-    {
-     "countryName": "US",
-     "pageviews": 5,
-     "visits": 5
+     "pageviews": 6,
+     "visits": 2
     },
     {
      "countryName": "ES",
@@ -108,18 +98,28 @@
      "countryName": "VN",
      "pageviews": 1,
      "visits": 1
+    },
+    {
+     "countryName": "CN",
+     "pageviews": 1,
+     "visits": 1
+    },
+    {
+     "countryName": "US",
+     "pageviews": 1,
+     "visits": 1
     }
    ],
    "devices": [
     {
-     "deviceType": "desktop",
-     "pageviews": 6,
-     "visits": 6
-    },
-    {
      "deviceType": "mobile",
      "pageviews": 5,
      "visits": 1
+    },
+    {
+     "deviceType": "desktop",
+     "pageviews": 4,
+     "visits": 4
     },
     {
      "deviceType": "tablet",
@@ -132,22 +132,6 @@
  "funnel": {
   "note": "Counts are unique visitors per day per step. Monthly figures sum daily uniques, so a person active on 3 days counts 3 times.",
   "by_day": [
-   {
-    "day": "2026-11-03",
-    "view": 1,
-    "hook": 0,
-    "plan": 0,
-    "calc_seen": 0,
-    "active": 1,
-    "explore": 0,
-    "start_seen": 0,
-    "faq": 0,
-    "bottom": 0,
-    "feedback": 0,
-    "share": 0,
-    "sc_retire_active": 1,
-    "sc_retire_view": 1
-   },
    {
     "day": "2026-11-04",
     "view": 2,
@@ -437,24 +421,10 @@
    },
    {
     "step": "view",
-    "lang": "en",
-    "device": "desktop",
-    "source": "direct",
-    "n": 2
-   },
-   {
-    "step": "view",
     "lang": "it",
     "device": "mobile",
     "source": "internal",
     "n": 2
-   },
-   {
-    "step": "calc_seen",
-    "lang": "en",
-    "device": "desktop",
-    "source": "direct",
-    "n": 1
    },
    {
     "step": "sc_buy_view",
