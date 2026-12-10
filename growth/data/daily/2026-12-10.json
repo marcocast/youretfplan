@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:56:55+00:00",
+ "generated_at": "2026-12-10T22:41:41+00:00",
  "range": {
   "from": "2026-11-05",
   "to": "2026-12-10"
@@ -8,27 +8,32 @@
  "web_analytics": {
   "by_day": [
    {
-    "date": "2026-11-08",
+    "date": "2026-11-05",
     "pageviews": 10,
     "visits": 10
    },
    {
-    "date": "2026-11-13",
+    "date": "2026-11-06",
     "pageviews": 10,
     "visits": 10
    },
    {
-    "date": "2026-11-25",
-    "pageviews": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-01",
+    "date": "2026-11-10",
     "pageviews": 10,
     "visits": 10
    },
    {
-    "date": "2026-12-03",
+    "date": "2026-11-12",
+    "pageviews": 10,
+    "visits": 0
+   },
+   {
+    "date": "2026-11-14",
+    "pageviews": 10,
+    "visits": 0
+   },
+   {
+    "date": "2026-11-30",
     "pageviews": 10,
     "visits": 0
    }
@@ -393,6 +398,7 @@
     "bottom": 0,
     "feedback": 0,
     "share": 0,
+    "sc_bank_view": 1,
     "sc_retire_view": 1
    }
   ],
@@ -409,6 +415,13 @@
     "lang": "it",
     "device": "mobile",
     "source": "internal",
+    "n": 1
+   },
+   {
+    "step": "sc_bank_view",
+    "lang": "en",
+    "device": "mobile",
+    "source": "direct",
     "n": 1
    },
    {
