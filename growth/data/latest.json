@@ -1,17 +1,12 @@
 {
- "generated_at": "2026-12-09T20:58:06+00:00",
+ "generated_at": "2026-12-10T19:56:55+00:00",
  "range": {
-  "from": "2026-11-04",
-  "to": "2026-12-09"
+  "from": "2026-11-05",
+  "to": "2026-12-10"
  },
  "errors": [],
  "web_analytics": {
   "by_day": [
-   {
-    "date": "2026-11-04",
-    "pageviews": 10,
-    "visits": 10
-   },
    {
     "date": "2026-11-08",
     "pageviews": 10,
@@ -42,8 +37,8 @@
    "pages": [
     {
      "requestPath": "/",
-     "pageviews": 4,
-     "visits": 4
+     "pageviews": 3,
+     "visits": 3
     },
     {
      "requestPath": "/it/pensione-affitto-o-etf/",
@@ -52,7 +47,7 @@
     },
     {
      "requestPath": "/it/",
-     "pageviews": 2,
+     "pageviews": 3,
      "visits": 0
     },
     {
@@ -64,35 +59,35 @@
      "requestPath": "/it/come-comprare-etf/",
      "pageviews": 1,
      "visits": 0
-    },
-    {
-     "requestPath": "/retired-rental-or-etf/",
-     "pageviews": 1,
-     "visits": 0
     }
    ],
    "referrers": [
     {
      "refererHost": "www.youretfplan.com",
-     "pageviews": 7,
+     "pageviews": 5,
      "visits": 0
     },
     {
      "refererHost": "",
-     "pageviews": 5,
-     "visits": 5
+     "pageviews": 4,
+     "visits": 4
+    },
+    {
+     "refererHost": "youretfplan.com",
+     "pageviews": 2,
+     "visits": 0
     }
    ],
    "countries": [
     {
-     "countryName": "FR",
-     "pageviews": 6,
-     "visits": 2
+     "countryName": "ES",
+     "pageviews": 5,
+     "visits": 0
     },
     {
-     "countryName": "ES",
+     "countryName": "FR",
      "pageviews": 3,
-     "visits": 0
+     "visits": 1
     },
     {
      "countryName": "VN",
@@ -112,18 +107,18 @@
    ],
    "devices": [
     {
-     "deviceType": "mobile",
-     "pageviews": 5,
-     "visits": 1
-    },
-    {
      "deviceType": "desktop",
-     "pageviews": 4,
+     "pageviews": 6,
      "visits": 4
     },
     {
      "deviceType": "tablet",
      "pageviews": 3,
+     "visits": 0
+    },
+    {
+     "deviceType": "mobile",
+     "pageviews": 2,
      "visits": 0
     }
    ]
@@ -132,24 +127,6 @@
  "funnel": {
   "note": "Counts are unique visitors per day per step. Monthly figures sum daily uniques, so a person active on 3 days counts 3 times.",
   "by_day": [
-   {
-    "day": "2026-11-04",
-    "view": 2,
-    "hook": 0,
-    "plan": 0,
-    "calc_seen": 1,
-    "active": 2,
-    "explore": 0,
-    "start_seen": 1,
-    "faq": 0,
-    "bottom": 0,
-    "feedback": 0,
-    "share": 0,
-    "sc_bank_active": 1,
-    "sc_bank_view": 1,
-    "sc_retire_active": 1,
-    "sc_retire_view": 1
-   },
    {
     "day": "2026-11-05",
     "view": 1,
@@ -402,29 +379,37 @@
     "feedback": 0,
     "share": 0,
     "sc_first_view": 1
+   },
+   {
+    "day": "2026-12-10",
+    "view": 1,
+    "hook": 0,
+    "plan": 0,
+    "calc_seen": 0,
+    "active": 0,
+    "explore": 0,
+    "start_seen": 0,
+    "faq": 0,
+    "bottom": 0,
+    "feedback": 0,
+    "share": 0,
+    "sc_retire_view": 1
    }
   ],
   "last_7_days_breakdown": [
-   {
-    "step": "active",
-    "lang": "it",
-    "device": "mobile",
-    "source": "internal",
-    "n": 2
-   },
-   {
-    "step": "sc_retire_active",
-    "lang": "it",
-    "device": "mobile",
-    "source": "internal",
-    "n": 2
-   },
    {
     "step": "view",
     "lang": "it",
     "device": "mobile",
     "source": "internal",
     "n": 2
+   },
+   {
+    "step": "active",
+    "lang": "it",
+    "device": "mobile",
+    "source": "internal",
+    "n": 1
    },
    {
     "step": "sc_buy_view",
@@ -441,9 +426,16 @@
     "n": 1
    },
    {
-    "step": "sc_retire_view",
-    "lang": "en",
+    "step": "sc_retire_active",
+    "lang": "it",
     "device": "mobile",
+    "source": "internal",
+    "n": 1
+   },
+   {
+    "step": "sc_retire_view",
+    "lang": "it",
+    "device": "desktop",
     "source": "internal",
     "n": 1
    },
@@ -456,9 +448,9 @@
    },
    {
     "step": "view",
-    "lang": "en",
-    "device": "mobile",
-    "source": "direct",
+    "lang": "it",
+    "device": "desktop",
+    "source": "internal",
     "n": 1
    }
   ],
