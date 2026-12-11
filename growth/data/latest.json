@@ -1,39 +1,34 @@
 {
- "generated_at": "2026-12-10T22:41:41+00:00",
+ "generated_at": "2026-12-11T21:08:22+00:00",
  "range": {
-  "from": "2026-11-05",
-  "to": "2026-12-10"
+  "from": "2026-11-06",
+  "to": "2026-12-11"
  },
  "errors": [],
  "web_analytics": {
   "by_day": [
    {
-    "date": "2026-11-05",
+    "date": "2026-11-08",
     "pageviews": 10,
     "visits": 10
    },
    {
-    "date": "2026-11-06",
+    "date": "2026-11-13",
     "pageviews": 10,
     "visits": 10
    },
    {
-    "date": "2026-11-10",
+    "date": "2026-11-25",
+    "pageviews": 20,
+    "visits": 20
+   },
+   {
+    "date": "2026-12-01",
     "pageviews": 10,
     "visits": 10
    },
    {
-    "date": "2026-11-12",
-    "pageviews": 10,
-    "visits": 0
-   },
-   {
-    "date": "2026-11-14",
-    "pageviews": 10,
-    "visits": 0
-   },
-   {
-    "date": "2026-11-30",
+    "date": "2026-12-03",
     "pageviews": 10,
     "visits": 0
    }
@@ -42,23 +37,18 @@
    "pages": [
     {
      "requestPath": "/",
-     "pageviews": 3,
-     "visits": 3
-    },
-    {
-     "requestPath": "/it/pensione-affitto-o-etf/",
-     "pageviews": 3,
-     "visits": 0
+     "pageviews": 2,
+     "visits": 2
     },
     {
      "requestPath": "/it/",
-     "pageviews": 3,
+     "pageviews": 2,
      "visits": 0
     },
     {
-     "requestPath": "/buy-vs-rent-etf/",
+     "requestPath": "/it/pensione-affitto-o-etf/",
      "pageviews": 1,
-     "visits": 1
+     "visits": 0
     },
     {
      "requestPath": "/it/come-comprare-etf/",
@@ -69,43 +59,33 @@
    "referrers": [
     {
      "refererHost": "www.youretfplan.com",
-     "pageviews": 5,
+     "pageviews": 2,
      "visits": 0
-    },
-    {
-     "refererHost": "",
-     "pageviews": 4,
-     "visits": 4
     },
     {
      "refererHost": "youretfplan.com",
      "pageviews": 2,
      "visits": 0
+    },
+    {
+     "refererHost": "",
+     "pageviews": 2,
+     "visits": 2
     }
    ],
    "countries": [
-    {
-     "countryName": "ES",
-     "pageviews": 5,
-     "visits": 0
-    },
     {
      "countryName": "FR",
      "pageviews": 3,
      "visits": 1
     },
     {
-     "countryName": "VN",
-     "pageviews": 1,
-     "visits": 1
+     "countryName": "ES",
+     "pageviews": 2,
+     "visits": 0
     },
     {
      "countryName": "CN",
-     "pageviews": 1,
-     "visits": 1
-    },
-    {
-     "countryName": "US",
      "pageviews": 1,
      "visits": 1
     }
@@ -113,13 +93,8 @@
    "devices": [
     {
      "deviceType": "desktop",
-     "pageviews": 6,
-     "visits": 4
-    },
-    {
-     "deviceType": "tablet",
-     "pageviews": 3,
-     "visits": 0
+     "pageviews": 4,
+     "visits": 2
     },
     {
      "deviceType": "mobile",
@@ -132,21 +107,6 @@
  "funnel": {
   "note": "Counts are unique visitors per day per step. Monthly figures sum daily uniques, so a person active on 3 days counts 3 times.",
   "by_day": [
-   {
-    "day": "2026-11-05",
-    "view": 1,
-    "hook": 0,
-    "plan": 0,
-    "calc_seen": 1,
-    "active": 0,
-    "explore": 0,
-    "start_seen": 1,
-    "faq": 0,
-    "bottom": 0,
-    "feedback": 0,
-    "share": 0,
-    "sc_bank_view": 1
-   },
    {
     "day": "2026-11-06",
     "view": 3,
@@ -404,30 +364,9 @@
   ],
   "last_7_days_breakdown": [
    {
-    "step": "view",
-    "lang": "it",
-    "device": "mobile",
-    "source": "internal",
-    "n": 2
-   },
-   {
-    "step": "active",
-    "lang": "it",
-    "device": "mobile",
-    "source": "internal",
-    "n": 1
-   },
-   {
     "step": "sc_bank_view",
     "lang": "en",
     "device": "mobile",
-    "source": "direct",
-    "n": 1
-   },
-   {
-    "step": "sc_buy_view",
-    "lang": "en",
-    "device": "desktop",
     "source": "direct",
     "n": 1
    },
@@ -439,23 +378,9 @@
     "n": 1
    },
    {
-    "step": "sc_retire_active",
-    "lang": "it",
-    "device": "mobile",
-    "source": "internal",
-    "n": 1
-   },
-   {
     "step": "sc_retire_view",
     "lang": "it",
     "device": "desktop",
-    "source": "internal",
-    "n": 1
-   },
-   {
-    "step": "sc_retire_view",
-    "lang": "it",
-    "device": "mobile",
     "source": "internal",
     "n": 1
    },
@@ -463,6 +388,13 @@
     "step": "view",
     "lang": "it",
     "device": "desktop",
+    "source": "internal",
+    "n": 1
+   },
+   {
+    "step": "view",
+    "lang": "it",
+    "device": "mobile",
     "source": "internal",
     "n": 1
    }
