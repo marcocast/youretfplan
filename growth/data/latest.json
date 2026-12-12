@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T23:29:47+00:00",
+ "generated_at": "2026-12-12T19:53:59+00:00",
  "range": {
-  "from": "2026-11-06",
-  "to": "2026-12-11"
+  "from": "2026-11-07",
+  "to": "2026-12-12"
  },
  "errors": [],
  "web_analytics": {
@@ -41,27 +41,17 @@
      "visits": 2
     },
     {
-     "requestPath": "/it/",
-     "pageviews": 2,
-     "visits": 0
-    },
-    {
      "requestPath": "/it/pensione-affitto-o-etf/",
      "pageviews": 1,
      "visits": 0
     },
     {
-     "requestPath": "/it/come-comprare-etf/",
+     "requestPath": "/it/",
      "pageviews": 1,
      "visits": 0
     }
    ],
    "referrers": [
-    {
-     "refererHost": "www.youretfplan.com",
-     "pageviews": 2,
-     "visits": 0
-    },
     {
      "refererHost": "youretfplan.com",
      "pageviews": 2,
@@ -75,17 +65,17 @@
    ],
    "countries": [
     {
-     "countryName": "FR",
-     "pageviews": 3,
-     "visits": 1
-    },
-    {
      "countryName": "ES",
      "pageviews": 2,
      "visits": 0
     },
     {
      "countryName": "CN",
+     "pageviews": 1,
+     "visits": 1
+    },
+    {
+     "countryName": "FR",
      "pageviews": 1,
      "visits": 1
     }
@@ -95,11 +85,6 @@
      "deviceType": "desktop",
      "pageviews": 4,
      "visits": 2
-    },
-    {
-     "deviceType": "mobile",
-     "pageviews": 2,
-     "visits": 0
     }
    ]
   }
@@ -107,20 +92,6 @@
  "funnel": {
   "note": "Counts are unique visitors per day per step. Monthly figures sum daily uniques, so a person active on 3 days counts 3 times.",
   "by_day": [
-   {
-    "day": "2026-11-06",
-    "view": 3,
-    "hook": 0,
-    "plan": 0,
-    "calc_seen": 0,
-    "active": 0,
-    "explore": 0,
-    "start_seen": 0,
-    "faq": 0,
-    "bottom": 0,
-    "feedback": 0,
-    "share": 0
-   },
    {
     "day": "2026-11-08",
     "view": 4,
@@ -371,13 +342,6 @@
     "n": 1
    },
    {
-    "step": "sc_first_view",
-    "lang": "it",
-    "device": "mobile",
-    "source": "internal",
-    "n": 1
-   },
-   {
     "step": "sc_retire_view",
     "lang": "it",
     "device": "desktop",
@@ -388,13 +352,6 @@
     "step": "view",
     "lang": "it",
     "device": "desktop",
-    "source": "internal",
-    "n": 1
-   },
-   {
-    "step": "view",
-    "lang": "it",
-    "device": "mobile",
     "source": "internal",
     "n": 1
    }
