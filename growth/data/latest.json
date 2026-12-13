@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T22:10:33+00:00",
+ "generated_at": "2026-12-13T19:19:11+00:00",
  "range": {
-  "from": "2026-11-07",
-  "to": "2026-12-12"
+  "from": "2026-11-08",
+  "to": "2026-12-13"
  },
  "errors": [],
  "web_analytics": {
@@ -37,8 +37,8 @@
    "pages": [
     {
      "requestPath": "/",
-     "pageviews": 2,
-     "visits": 2
+     "pageviews": 3,
+     "visits": 3
     },
     {
      "requestPath": "/it/pensione-affitto-o-etf/",
@@ -53,14 +53,14 @@
    ],
    "referrers": [
     {
+     "refererHost": "",
+     "pageviews": 3,
+     "visits": 3
+    },
+    {
      "refererHost": "youretfplan.com",
      "pageviews": 2,
      "visits": 0
-    },
-    {
-     "refererHost": "",
-     "pageviews": 2,
-     "visits": 2
     }
    ],
    "countries": [
@@ -78,13 +78,18 @@
      "countryName": "FR",
      "pageviews": 1,
      "visits": 1
+    },
+    {
+     "countryName": "US",
+     "pageviews": 1,
+     "visits": 1
     }
    ],
    "devices": [
     {
      "deviceType": "desktop",
-     "pageviews": 4,
-     "visits": 2
+     "pageviews": 5,
+     "visits": 3
     }
    ]
   }
