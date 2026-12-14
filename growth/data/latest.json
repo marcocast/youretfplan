@@ -1,17 +1,12 @@
 {
- "generated_at": "2026-12-13T21:34:32+00:00",
+ "generated_at": "2026-12-14T21:18:45+00:00",
  "range": {
-  "from": "2026-11-08",
-  "to": "2026-12-13"
+  "from": "2026-11-09",
+  "to": "2026-12-14"
  },
  "errors": [],
  "web_analytics": {
   "by_day": [
-   {
-    "date": "2026-11-08",
-    "pageviews": 10,
-    "visits": 10
-   },
    {
     "date": "2026-11-13",
     "pageviews": 10,
@@ -97,23 +92,6 @@
  "funnel": {
   "note": "Counts are unique visitors per day per step. Monthly figures sum daily uniques, so a person active on 3 days counts 3 times.",
   "by_day": [
-   {
-    "day": "2026-11-08",
-    "view": 4,
-    "hook": 0,
-    "plan": 0,
-    "calc_seen": 1,
-    "active": 0,
-    "explore": 0,
-    "start_seen": 1,
-    "faq": 0,
-    "bottom": 1,
-    "feedback": 0,
-    "share": 0,
-    "sc_bank_view": 1,
-    "sc_own_view": 1,
-    "sc_retire_view": 2
-   },
    {
     "day": "2026-11-10",
     "view": 2,
