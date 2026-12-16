@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T01:41:58+00:00",
+ "generated_at": "2026-12-16T00:35:12+00:00",
  "range": {
-  "from": "2026-11-10",
-  "to": "2026-12-15"
+  "from": "2026-11-11",
+  "to": "2026-12-16"
  },
  "errors": [],
  "web_analytics": {
@@ -26,6 +26,11 @@
     "date": "2026-12-03",
     "pageviews": 10,
     "visits": 0
+   },
+   {
+    "date": "2026-12-15",
+    "pageviews": 10,
+    "visits": 10
    }
   ],
   "last_7_days": {
@@ -39,6 +44,11 @@
      "requestPath": "/it/pensione-affitto-o-etf/",
      "pageviews": 1,
      "visits": 0
+    },
+    {
+     "requestPath": "/es/jubilado-alquiler-o-etf/",
+     "pageviews": 1,
+     "visits": 1
     },
     {
      "requestPath": "/it/",
@@ -56,13 +66,18 @@
      "refererHost": "youretfplan.com",
      "pageviews": 2,
      "visits": 0
+    },
+    {
+     "refererHost": "www.google.com",
+     "pageviews": 1,
+     "visits": 1
     }
    ],
    "countries": [
     {
      "countryName": "ES",
-     "pageviews": 2,
-     "visits": 0
+     "pageviews": 3,
+     "visits": 1
     },
     {
      "countryName": "CN",
@@ -85,6 +100,11 @@
      "deviceType": "desktop",
      "pageviews": 5,
      "visits": 3
+    },
+    {
+     "deviceType": "mobile",
+     "pageviews": 1,
+     "visits": 1
     }
    ]
   }
@@ -92,20 +112,6 @@
  "funnel": {
   "note": "Counts are unique visitors per day per step. Monthly figures sum daily uniques, so a person active on 3 days counts 3 times.",
   "by_day": [
-   {
-    "day": "2026-11-10",
-    "view": 2,
-    "hook": 0,
-    "plan": 0,
-    "calc_seen": 0,
-    "active": 0,
-    "explore": 0,
-    "start_seen": 0,
-    "faq": 0,
-    "bottom": 0,
-    "feedback": 0,
-    "share": 0
-   },
    {
     "day": "2026-11-12",
     "view": 2,
@@ -314,6 +320,21 @@
     "share": 0,
     "sc_bank_view": 1,
     "sc_retire_view": 1
+   },
+   {
+    "day": "2026-12-15",
+    "view": 0,
+    "hook": 0,
+    "plan": 0,
+    "calc_seen": 0,
+    "active": 0,
+    "explore": 0,
+    "start_seen": 0,
+    "faq": 0,
+    "bottom": 0,
+    "feedback": 0,
+    "share": 0,
+    "sc_retire_view": 1
    }
   ],
   "last_7_days_breakdown": [
@@ -322,6 +343,13 @@
     "lang": "en",
     "device": "mobile",
     "source": "direct",
+    "n": 1
+   },
+   {
+    "step": "sc_retire_view",
+    "lang": "es",
+    "device": "mobile",
+    "source": "search:google.com",
     "n": 1
    },
    {
