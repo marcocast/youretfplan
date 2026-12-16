@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:19:34+00:00",
+ "generated_at": "2026-12-16T15:30:35+00:00",
  "range": {
   "from": "2026-11-11",
   "to": "2026-12-16"
@@ -37,8 +37,8 @@
    "pages": [
     {
      "requestPath": "/",
-     "pageviews": 3,
-     "visits": 3
+     "pageviews": 7,
+     "visits": 7
     },
     {
      "requestPath": "/it/pensione-affitto-o-etf/",
@@ -59,8 +59,8 @@
    "referrers": [
     {
      "refererHost": "",
-     "pageviews": 3,
-     "visits": 3
+     "pageviews": 6,
+     "visits": 6
     },
     {
      "refererHost": "youretfplan.com",
@@ -71,9 +71,19 @@
      "refererHost": "www.google.com",
      "pageviews": 1,
      "visits": 1
+    },
+    {
+     "refererHost": "bing.com",
+     "pageviews": 1,
+     "visits": 1
     }
    ],
    "countries": [
+    {
+     "countryName": "US",
+     "pageviews": 5,
+     "visits": 5
+    },
     {
      "countryName": "ES",
      "pageviews": 3,
@@ -88,18 +98,13 @@
      "countryName": "FR",
      "pageviews": 1,
      "visits": 1
-    },
-    {
-     "countryName": "US",
-     "pageviews": 1,
-     "visits": 1
     }
    ],
    "devices": [
     {
      "deviceType": "desktop",
-     "pageviews": 5,
-     "visits": 3
+     "pageviews": 9,
+     "visits": 7
     },
     {
      "deviceType": "mobile",
@@ -335,9 +340,30 @@
     "feedback": 0,
     "share": 0,
     "sc_retire_view": 1
+   },
+   {
+    "day": "2026-12-16",
+    "view": 3,
+    "hook": 0,
+    "plan": 0,
+    "calc_seen": 0,
+    "active": 0,
+    "explore": 0,
+    "start_seen": 0,
+    "faq": 0,
+    "bottom": 0,
+    "feedback": 0,
+    "share": 0
    }
   ],
   "last_7_days_breakdown": [
+   {
+    "step": "view",
+    "lang": "en",
+    "device": "desktop",
+    "source": "direct",
+    "n": 2
+   },
    {
     "step": "sc_bank_view",
     "lang": "en",
@@ -357,6 +383,13 @@
     "lang": "it",
     "device": "desktop",
     "source": "internal",
+    "n": 1
+   },
+   {
+    "step": "view",
+    "lang": "en",
+    "device": "desktop",
+    "source": "search:bing.com",
     "n": 1
    },
    {
