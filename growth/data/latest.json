@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T13:02:56+00:00",
+ "generated_at": "2026-12-18T10:41:10+00:00",
  "range": {
-  "from": "2026-11-12",
-  "to": "2026-12-17"
+  "from": "2026-11-13",
+  "to": "2026-12-18"
  },
  "errors": [],
  "web_analytics": {
@@ -41,19 +41,9 @@
      "visits": 5
     },
     {
-     "requestPath": "/it/pensione-affitto-o-etf/",
-     "pageviews": 1,
-     "visits": 0
-    },
-    {
      "requestPath": "/es/jubilado-alquiler-o-etf/",
      "pageviews": 1,
      "visits": 1
-    },
-    {
-     "requestPath": "/it/",
-     "pageviews": 1,
-     "visits": 0
     }
    ],
    "referrers": [
@@ -61,11 +51,6 @@
      "refererHost": "",
      "pageviews": 4,
      "visits": 4
-    },
-    {
-     "refererHost": "youretfplan.com",
-     "pageviews": 2,
-     "visits": 0
     },
     {
      "refererHost": "www.google.com",
@@ -86,14 +71,14 @@
     },
     {
      "countryName": "ES",
-     "pageviews": 3,
+     "pageviews": 1,
      "visits": 1
     }
    ],
    "devices": [
     {
      "deviceType": "desktop",
-     "pageviews": 7,
+     "pageviews": 5,
      "visits": 5
     },
     {
@@ -107,21 +92,6 @@
  "funnel": {
   "note": "Counts are unique visitors per day per step. Monthly figures sum daily uniques, so a person active on 3 days counts 3 times.",
   "by_day": [
-   {
-    "day": "2026-11-12",
-    "view": 2,
-    "hook": 0,
-    "plan": 0,
-    "calc_seen": 0,
-    "active": 0,
-    "explore": 0,
-    "start_seen": 0,
-    "faq": 0,
-    "bottom": 0,
-    "feedback": 0,
-    "share": 0,
-    "sc_retire_view": 1
-   },
    {
     "day": "2026-11-13",
     "view": 1,
@@ -355,13 +325,6 @@
     "n": 2
    },
    {
-    "step": "sc_bank_view",
-    "lang": "en",
-    "device": "mobile",
-    "source": "direct",
-    "n": 1
-   },
-   {
     "step": "sc_retire_view",
     "lang": "es",
     "device": "mobile",
@@ -369,24 +332,10 @@
     "n": 1
    },
    {
-    "step": "sc_retire_view",
-    "lang": "it",
-    "device": "desktop",
-    "source": "internal",
-    "n": 1
-   },
-   {
     "step": "view",
     "lang": "en",
     "device": "desktop",
     "source": "search:bing.com",
-    "n": 1
-   },
-   {
-    "step": "view",
-    "lang": "it",
-    "device": "desktop",
-    "source": "internal",
     "n": 1
    }
   ],
