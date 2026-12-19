@@ -1,17 +1,12 @@
 {
- "generated_at": "2026-12-18T12:44:38+00:00",
+ "generated_at": "2026-12-19T10:12:23+00:00",
  "range": {
-  "from": "2026-11-13",
-  "to": "2026-12-18"
+  "from": "2026-11-14",
+  "to": "2026-12-19"
  },
  "errors": [],
  "web_analytics": {
   "by_day": [
-   {
-    "date": "2026-11-13",
-    "pageviews": 10,
-    "visits": 10
-   },
    {
     "date": "2026-11-25",
     "pageviews": 20,
@@ -92,20 +87,6 @@
  "funnel": {
   "note": "Counts are unique visitors per day per step. Monthly figures sum daily uniques, so a person active on 3 days counts 3 times.",
   "by_day": [
-   {
-    "day": "2026-11-13",
-    "view": 1,
-    "hook": 0,
-    "plan": 0,
-    "calc_seen": 1,
-    "active": 0,
-    "explore": 0,
-    "start_seen": 1,
-    "faq": 0,
-    "bottom": 0,
-    "feedback": 0,
-    "share": 0
-   },
    {
     "day": "2026-11-14",
     "view": 2,
