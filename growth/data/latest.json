@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T12:06:08+00:00",
+ "generated_at": "2026-12-20T10:16:29+00:00",
  "range": {
-  "from": "2026-11-14",
-  "to": "2026-12-19"
+  "from": "2026-11-15",
+  "to": "2026-12-20"
  },
  "errors": [],
  "web_analytics": {
@@ -87,23 +87,6 @@
  "funnel": {
   "note": "Counts are unique visitors per day per step. Monthly figures sum daily uniques, so a person active on 3 days counts 3 times.",
   "by_day": [
-   {
-    "day": "2026-11-14",
-    "view": 2,
-    "hook": 0,
-    "plan": 0,
-    "calc_seen": 0,
-    "active": 1,
-    "explore": 0,
-    "start_seen": 0,
-    "faq": 0,
-    "bottom": 0,
-    "feedback": 0,
-    "share": 0,
-    "sc_buy_active": 1,
-    "sc_buy_view": 1,
-    "sc_inherit_view": 1
-   },
    {
     "day": "2026-11-15",
     "view": 3,
@@ -313,6 +296,20 @@
     "sc_first_view": 1,
     "sc_fund_view": 1,
     "sc_let_view": 1
+   },
+   {
+    "day": "2026-12-20",
+    "view": 1,
+    "hook": 0,
+    "plan": 0,
+    "calc_seen": 0,
+    "active": 0,
+    "explore": 0,
+    "start_seen": 0,
+    "faq": 0,
+    "bottom": 0,
+    "feedback": 0,
+    "share": 0
    }
   ],
   "last_7_days_breakdown": [
@@ -321,7 +318,7 @@
     "lang": "en",
     "device": "desktop",
     "source": "direct",
-    "n": 2
+    "n": 3
    },
    {
     "step": "sc_crash_view",
