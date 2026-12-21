@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T12:15:09+00:00",
+ "generated_at": "2026-12-21T12:06:22+00:00",
  "range": {
-  "from": "2026-11-15",
-  "to": "2026-12-20"
+  "from": "2026-11-16",
+  "to": "2026-12-21"
  },
  "errors": [],
  "web_analytics": {
@@ -36,12 +36,27 @@
      "visits": 5
     },
     {
+     "requestPath": "/it/pensione-affitto-o-etf/",
+     "pageviews": 3,
+     "visits": 0
+    },
+    {
      "requestPath": "/es/jubilado-alquiler-o-etf/",
      "pageviews": 1,
      "visits": 1
+    },
+    {
+     "requestPath": "/it/",
+     "pageviews": 1,
+     "visits": 0
     }
    ],
    "referrers": [
+    {
+     "refererHost": "www.youretfplan.com",
+     "pageviews": 4,
+     "visits": 0
+    },
     {
      "refererHost": "",
      "pageviews": 4,
@@ -65,6 +80,11 @@
      "visits": 5
     },
     {
+     "countryName": "FR",
+     "pageviews": 4,
+     "visits": 0
+    },
+    {
      "countryName": "ES",
      "pageviews": 1,
      "visits": 1
@@ -77,6 +97,11 @@
      "visits": 5
     },
     {
+     "deviceType": "tablet",
+     "pageviews": 4,
+     "visits": 0
+    },
+    {
      "deviceType": "mobile",
      "pageviews": 1,
      "visits": 1
@@ -87,20 +112,6 @@
  "funnel": {
   "note": "Counts are unique visitors per day per step. Monthly figures sum daily uniques, so a person active on 3 days counts 3 times.",
   "by_day": [
-   {
-    "day": "2026-11-15",
-    "view": 3,
-    "hook": 1,
-    "plan": 1,
-    "calc_seen": 1,
-    "active": 1,
-    "explore": 0,
-    "start_seen": 1,
-    "faq": 0,
-    "bottom": 1,
-    "feedback": 0,
-    "share": 0
-   },
    {
     "day": "2026-11-19",
     "view": 2,
@@ -310,6 +321,22 @@
     "bottom": 0,
     "feedback": 0,
     "share": 0
+   },
+   {
+    "day": "2026-12-21",
+    "view": 1,
+    "hook": 0,
+    "plan": 0,
+    "calc_seen": 1,
+    "active": 1,
+    "explore": 0,
+    "start_seen": 1,
+    "faq": 0,
+    "bottom": 0,
+    "feedback": 0,
+    "share": 0,
+    "sc_retire_active": 1,
+    "sc_retire_view": 1
    }
   ],
   "last_7_days_breakdown": [
@@ -319,6 +346,20 @@
     "device": "desktop",
     "source": "direct",
     "n": 3
+   },
+   {
+    "step": "active",
+    "lang": "it",
+    "device": "mobile",
+    "source": "internal",
+    "n": 1
+   },
+   {
+    "step": "calc_seen",
+    "lang": "it",
+    "device": "mobile",
+    "source": "direct",
+    "n": 1
    },
    {
     "step": "sc_crash_view",
@@ -349,6 +390,13 @@
     "n": 1
    },
    {
+    "step": "sc_retire_active",
+    "lang": "it",
+    "device": "mobile",
+    "source": "internal",
+    "n": 1
+   },
+   {
     "step": "sc_retire_view",
     "lang": "es",
     "device": "mobile",
@@ -356,10 +404,24 @@
     "n": 1
    },
    {
+    "step": "sc_retire_view",
+    "lang": "it",
+    "device": "mobile",
+    "source": "internal",
+    "n": 1
+   },
+   {
     "step": "view",
     "lang": "en",
     "device": "desktop",
     "source": "search:bing.com",
+    "n": 1
+   },
+   {
+    "step": "view",
+    "lang": "it",
+    "device": "mobile",
+    "source": "direct",
     "n": 1
    }
   ],
@@ -374,7 +436,7 @@
    },
    {
     "month": "2026-12",
-    "active_user_days": 2
+    "active_user_days": 3
    }
   ]
  },
