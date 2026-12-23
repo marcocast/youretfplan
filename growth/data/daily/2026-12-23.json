@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:41:06+00:00",
+ "generated_at": "2026-12-23T13:48:02+00:00",
  "range": {
   "from": "2026-11-18",
   "to": "2026-12-23"
@@ -42,7 +42,7 @@
     },
     {
      "requestPath": "/it/",
-     "pageviews": 1,
+     "pageviews": 2,
      "visits": 0
     }
    ],
@@ -54,7 +54,7 @@
     },
     {
      "refererHost": "www.youretfplan.com",
-     "pageviews": 4,
+     "pageviews": 5,
      "visits": 0
     },
     {
@@ -78,12 +78,17 @@
      "countryName": "CN",
      "pageviews": 3,
      "visits": 3
+    },
+    {
+     "countryName": "IT",
+     "pageviews": 1,
+     "visits": 0
     }
    ],
    "devices": [
     {
      "deviceType": "desktop",
-     "pageviews": 8,
+     "pageviews": 9,
      "visits": 8
     },
     {
@@ -322,6 +327,20 @@
     "share": 0,
     "sc_retire_active": 1,
     "sc_retire_view": 1
+   },
+   {
+    "day": "2026-12-23",
+    "view": 1,
+    "hook": 0,
+    "plan": 0,
+    "calc_seen": 1,
+    "active": 0,
+    "explore": 0,
+    "start_seen": 0,
+    "faq": 0,
+    "bottom": 0,
+    "feedback": 0,
+    "share": 0
    }
   ],
   "last_7_days_breakdown": [
@@ -337,6 +356,13 @@
     "lang": "it",
     "device": "mobile",
     "source": "internal",
+    "n": 1
+   },
+   {
+    "step": "calc_seen",
+    "lang": "it",
+    "device": "desktop",
+    "source": "direct",
     "n": 1
    },
    {
@@ -393,6 +419,13 @@
     "lang": "en",
     "device": "desktop",
     "source": "search:bing.com",
+    "n": 1
+   },
+   {
+    "step": "view",
+    "lang": "it",
+    "device": "desktop",
+    "source": "direct",
     "n": 1
    },
    {
