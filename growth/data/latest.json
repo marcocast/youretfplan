@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T13:59:27+00:00",
+ "generated_at": "2026-12-23T11:41:06+00:00",
  "range": {
-  "from": "2026-11-17",
-  "to": "2026-12-22"
+  "from": "2026-11-18",
+  "to": "2026-12-23"
  },
  "errors": [],
  "web_analytics": {
@@ -32,18 +32,13 @@
    "pages": [
     {
      "requestPath": "/",
-     "pageviews": 7,
-     "visits": 7
+     "pageviews": 8,
+     "visits": 8
     },
     {
      "requestPath": "/it/pensione-affitto-o-etf/",
      "pageviews": 3,
      "visits": 0
-    },
-    {
-     "requestPath": "/es/jubilado-alquiler-o-etf/",
-     "pageviews": 1,
-     "visits": 1
     },
     {
      "requestPath": "/it/",
@@ -54,18 +49,13 @@
    "referrers": [
     {
      "refererHost": "",
-     "pageviews": 6,
-     "visits": 6
+     "pageviews": 7,
+     "visits": 7
     },
     {
      "refererHost": "www.youretfplan.com",
      "pageviews": 4,
      "visits": 0
-    },
-    {
-     "refererHost": "www.google.com",
-     "pageviews": 1,
-     "visits": 1
     },
     {
      "refererHost": "bing.com",
@@ -86,30 +76,20 @@
     },
     {
      "countryName": "CN",
-     "pageviews": 2,
-     "visits": 2
-    },
-    {
-     "countryName": "ES",
-     "pageviews": 1,
-     "visits": 1
+     "pageviews": 3,
+     "visits": 3
     }
    ],
    "devices": [
     {
      "deviceType": "desktop",
-     "pageviews": 7,
-     "visits": 7
+     "pageviews": 8,
+     "visits": 8
     },
     {
      "deviceType": "tablet",
      "pageviews": 4,
      "visits": 0
-    },
-    {
-     "deviceType": "mobile",
-     "pageviews": 1,
-     "visits": 1
     }
    ]
   }
@@ -399,13 +379,6 @@
     "lang": "it",
     "device": "mobile",
     "source": "internal",
-    "n": 1
-   },
-   {
-    "step": "sc_retire_view",
-    "lang": "es",
-    "device": "mobile",
-    "source": "search:google.com",
     "n": 1
    },
    {
