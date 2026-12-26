@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T13:45:30+00:00",
+ "generated_at": "2026-12-26T11:09:47+00:00",
  "range": {
-  "from": "2026-11-20",
-  "to": "2026-12-25"
+  "from": "2026-11-21",
+  "to": "2026-12-26"
  },
  "errors": [],
  "web_analytics": {
@@ -47,7 +47,7 @@
     },
     {
      "requestPath": "/it/",
-     "pageviews": 2,
+     "pageviews": 3,
      "visits": 0
     },
     {
@@ -66,6 +66,11 @@
      "refererHost": "",
      "pageviews": 5,
      "visits": 5
+    },
+    {
+     "refererHost": "youretfplan.com",
+     "pageviews": 1,
+     "visits": 0
     },
     {
      "refererHost": "www.google.com",
@@ -90,6 +95,11 @@
      "visits": 1
     },
     {
+     "countryName": "ES",
+     "pageviews": 1,
+     "visits": 0
+    },
+    {
      "countryName": "US",
      "pageviews": 1,
      "visits": 1
@@ -98,7 +108,7 @@
    "devices": [
     {
      "deviceType": "desktop",
-     "pageviews": 6,
+     "pageviews": 7,
      "visits": 5
     },
     {
@@ -344,9 +354,44 @@
     "share": 0,
     "sc_own_active": 1,
     "sc_own_view": 1
+   },
+   {
+    "day": "2026-12-25",
+    "view": 1,
+    "hook": 1,
+    "plan": 1,
+    "calc_seen": 1,
+    "active": 1,
+    "explore": 1,
+    "start_seen": 1,
+    "faq": 0,
+    "bottom": 0,
+    "feedback": 0,
+    "share": 0
    }
   ],
   "last_7_days_breakdown": [
+   {
+    "step": "calc_seen",
+    "lang": "it",
+    "device": "desktop",
+    "source": "direct",
+    "n": 2
+   },
+   {
+    "step": "view",
+    "lang": "it",
+    "device": "desktop",
+    "source": "direct",
+    "n": 2
+   },
+   {
+    "step": "active",
+    "lang": "it",
+    "device": "desktop",
+    "source": "direct",
+    "n": 1
+   },
    {
     "step": "active",
     "lang": "it",
@@ -364,41 +409,20 @@
    {
     "step": "calc_seen",
     "lang": "it",
-    "device": "desktop",
-    "source": "direct",
-    "n": 1
-   },
-   {
-    "step": "calc_seen",
-    "lang": "it",
     "device": "mobile",
     "source": "direct",
     "n": 1
    },
    {
-    "step": "sc_crash_view",
-    "lang": "en",
+    "step": "hook",
+    "lang": "it",
     "device": "desktop",
     "source": "direct",
     "n": 1
    },
    {
-    "step": "sc_first_view",
-    "lang": "en",
-    "device": "desktop",
-    "source": "direct",
-    "n": 1
-   },
-   {
-    "step": "sc_fund_view",
-    "lang": "en",
-    "device": "desktop",
-    "source": "direct",
-    "n": 1
-   },
-   {
-    "step": "sc_let_view",
-    "lang": "en",
+    "step": "plan",
+    "lang": "it",
     "device": "desktop",
     "source": "direct",
     "n": 1
@@ -441,13 +465,6 @@
    {
     "step": "view",
     "lang": "it",
-    "device": "desktop",
-    "source": "direct",
-    "n": 1
-   },
-   {
-    "step": "view",
-    "lang": "it",
     "device": "mobile",
     "source": "direct",
     "n": 1
@@ -464,7 +481,7 @@
    },
    {
     "month": "2026-12",
-    "active_user_days": 4
+    "active_user_days": 5
    }
   ]
  },
