@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T13:01:33+00:00",
+ "generated_at": "2026-12-27T11:18:33+00:00",
  "range": {
-  "from": "2026-11-21",
-  "to": "2026-12-26"
+  "from": "2026-11-22",
+  "to": "2026-12-27"
  },
  "errors": [],
  "web_analytics": {
@@ -37,8 +37,8 @@
    "pages": [
     {
      "requestPath": "/",
-     "pageviews": 5,
-     "visits": 5
+     "pageviews": 7,
+     "visits": 7
     },
     {
      "requestPath": "/it/pensione-affitto-o-etf/",
@@ -58,14 +58,14 @@
    ],
    "referrers": [
     {
+     "refererHost": "",
+     "pageviews": 7,
+     "visits": 7
+    },
+    {
      "refererHost": "www.youretfplan.com",
      "pageviews": 5,
      "visits": 0
-    },
-    {
-     "refererHost": "",
-     "pageviews": 5,
-     "visits": 5
     },
     {
      "refererHost": "youretfplan.com",
@@ -95,21 +95,26 @@
      "visits": 1
     },
     {
+     "countryName": "US",
+     "pageviews": 2,
+     "visits": 2
+    },
+    {
+     "countryName": "GB",
+     "pageviews": 1,
+     "visits": 1
+    },
+    {
      "countryName": "ES",
      "pageviews": 1,
      "visits": 0
-    },
-    {
-     "countryName": "US",
-     "pageviews": 1,
-     "visits": 1
     }
    ],
    "devices": [
     {
      "deviceType": "desktop",
-     "pageviews": 7,
-     "visits": 5
+     "pageviews": 9,
+     "visits": 7
     },
     {
      "deviceType": "tablet",
@@ -127,20 +132,6 @@
  "funnel": {
   "note": "Counts are unique visitors per day per step. Monthly figures sum daily uniques, so a person active on 3 days counts 3 times.",
   "by_day": [
-   {
-    "day": "2026-11-21",
-    "view": 1,
-    "hook": 0,
-    "plan": 0,
-    "calc_seen": 0,
-    "active": 0,
-    "explore": 0,
-    "start_seen": 0,
-    "faq": 0,
-    "bottom": 0,
-    "feedback": 0,
-    "share": 0
-   },
    {
     "day": "2026-11-25",
     "view": 1,
@@ -368,12 +359,33 @@
     "bottom": 0,
     "feedback": 0,
     "share": 0
+   },
+   {
+    "day": "2026-12-27",
+    "view": 1,
+    "hook": 0,
+    "plan": 0,
+    "calc_seen": 0,
+    "active": 0,
+    "explore": 0,
+    "start_seen": 0,
+    "faq": 0,
+    "bottom": 0,
+    "feedback": 0,
+    "share": 0
    }
   ],
   "last_7_days_breakdown": [
    {
     "step": "calc_seen",
     "lang": "it",
+    "device": "desktop",
+    "source": "direct",
+    "n": 2
+   },
+   {
+    "step": "view",
+    "lang": "en",
     "device": "desktop",
     "source": "direct",
     "n": 2
@@ -453,13 +465,6 @@
     "lang": "it",
     "device": "mobile",
     "source": "internal",
-    "n": 1
-   },
-   {
-    "step": "view",
-    "lang": "en",
-    "device": "desktop",
-    "source": "direct",
     "n": 1
    },
    {
