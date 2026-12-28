@@ -1,44 +1,18 @@
 {
- "generated_at": "2026-12-27T13:15:38+00:00",
+ "generated_at": "2026-12-28T13:30:16+00:00",
  "range": {
-  "from": "2026-11-22",
-  "to": "2026-12-27"
+  "from": "2026-11-23",
+  "to": "2026-12-28"
  },
  "errors": [],
  "web_analytics": {
-  "by_day": [
-   {
-    "date": "2026-11-25",
-    "pageviews": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-01",
-    "pageviews": 10,
-    "visits": 10
-   },
-   {
-    "date": "2026-12-03",
-    "pageviews": 10,
-    "visits": 0
-   },
-   {
-    "date": "2026-12-15",
-    "pageviews": 10,
-    "visits": 10
-   },
-   {
-    "date": "2026-12-23",
-    "pageviews": 10,
-    "visits": 10
-   }
-  ],
+  "by_day": [],
   "last_7_days": {
    "pages": [
     {
      "requestPath": "/",
-     "pageviews": 8,
-     "visits": 8
+     "pageviews": 14,
+     "visits": 14
     },
     {
      "requestPath": "/it/pensione-affitto-o-etf/",
@@ -59,26 +33,16 @@
    "referrers": [
     {
      "refererHost": "",
-     "pageviews": 8,
-     "visits": 8
-    },
-    {
-     "refererHost": "www.youretfplan.com",
-     "pageviews": 5,
-     "visits": 0
-    },
-    {
-     "refererHost": "youretfplan.com",
-     "pageviews": 1,
-     "visits": 0
-    },
-    {
-     "refererHost": "www.google.com",
-     "pageviews": 1,
-     "visits": 1
+     "pageviews": 30,
+     "visits": 30
     }
    ],
    "countries": [
+    {
+     "countryName": "US",
+     "pageviews": 9,
+     "visits": 9
+    },
     {
      "countryName": "CN",
      "pageviews": 4,
@@ -88,11 +52,6 @@
      "countryName": "FR",
      "pageviews": 4,
      "visits": 0
-    },
-    {
-     "countryName": "US",
-     "pageviews": 3,
-     "visits": 3
     },
     {
      "countryName": "IT",
@@ -113,8 +72,8 @@
    "devices": [
     {
      "deviceType": "desktop",
-     "pageviews": 10,
-     "visits": 8
+     "pageviews": 15,
+     "visits": 13
     },
     {
      "deviceType": "tablet",
@@ -123,8 +82,8 @@
     },
     {
      "deviceType": "mobile",
-     "pageviews": 1,
-     "visits": 1
+     "pageviews": 2,
+     "visits": 2
     }
    ]
   }
@@ -373,19 +332,33 @@
     "bottom": 0,
     "feedback": 0,
     "share": 0
+   },
+   {
+    "day": "2026-12-28",
+    "view": 4,
+    "hook": 0,
+    "plan": 0,
+    "calc_seen": 0,
+    "active": 0,
+    "explore": 0,
+    "start_seen": 0,
+    "faq": 0,
+    "bottom": 0,
+    "feedback": 0,
+    "share": 0
    }
   ],
   "last_7_days_breakdown": [
    {
-    "step": "calc_seen",
-    "lang": "it",
-    "device": "desktop",
-    "source": "direct",
-    "n": 2
-   },
-   {
     "step": "view",
     "lang": "en",
+    "device": "desktop",
+    "source": "direct",
+    "n": 5
+   },
+   {
+    "step": "calc_seen",
+    "lang": "it",
     "device": "desktop",
     "source": "direct",
     "n": 2
