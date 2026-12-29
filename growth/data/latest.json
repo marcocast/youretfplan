@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:52:58+00:00",
+ "generated_at": "2026-12-29T14:59:36+00:00",
  "range": {
   "from": "2026-11-24",
   "to": "2026-12-29"
@@ -54,6 +54,11 @@
      "requestPath": "/it/affittare-o-vendere-casa-etf/",
      "pageviews": 1,
      "visits": 1
+    },
+    {
+     "requestPath": "/buy-to-let-vs-etf/",
+     "pageviews": 1,
+     "visits": 1
     }
    ],
    "referrers": [
@@ -61,6 +66,11 @@
      "refererHost": "",
      "pageviews": 15,
      "visits": 15
+    },
+    {
+     "refererHost": "www.google.com",
+     "pageviews": 2,
+     "visits": 2
     },
     {
      "refererHost": "www.youretfplan.com",
@@ -71,18 +81,13 @@
      "refererHost": "youretfplan.com",
      "pageviews": 1,
      "visits": 0
-    },
-    {
-     "refererHost": "www.google.com",
-     "pageviews": 1,
-     "visits": 1
     }
    ],
    "countries": [
     {
      "countryName": "US",
-     "pageviews": 10,
-     "visits": 10
+     "pageviews": 11,
+     "visits": 11
     },
     {
      "countryName": "CN",
@@ -108,8 +113,8 @@
    "devices": [
     {
      "deviceType": "desktop",
-     "pageviews": 15,
-     "visits": 13
+     "pageviews": 16,
+     "visits": 14
     },
     {
      "deviceType": "mobile",
@@ -377,6 +382,22 @@
     "bottom": 0,
     "feedback": 0,
     "share": 0
+   },
+   {
+    "day": "2026-12-29",
+    "view": 0,
+    "hook": 0,
+    "plan": 0,
+    "calc_seen": 0,
+    "active": 1,
+    "explore": 0,
+    "start_seen": 0,
+    "faq": 0,
+    "bottom": 0,
+    "feedback": 0,
+    "share": 0,
+    "sc_let_active": 1,
+    "sc_let_view": 1
    }
   ],
   "last_7_days_breakdown": [
@@ -400,6 +421,13 @@
     "device": "desktop",
     "source": "direct",
     "n": 2
+   },
+   {
+    "step": "active",
+    "lang": "en",
+    "device": "desktop",
+    "source": "search:google.com",
+    "n": 1
    },
    {
     "step": "active",
@@ -430,6 +458,20 @@
     "n": 1
    },
    {
+    "step": "sc_let_active",
+    "lang": "en",
+    "device": "desktop",
+    "source": "search:google.com",
+    "n": 1
+   },
+   {
+    "step": "sc_let_view",
+    "lang": "en",
+    "device": "desktop",
+    "source": "search:google.com",
+    "n": 1
+   },
+   {
     "step": "sc_own_active",
     "lang": "it",
     "device": "mobile",
@@ -455,7 +497,7 @@
    },
    {
     "month": "2026-12",
-    "active_user_days": 5
+    "active_user_days": 6
    }
   ]
  },
