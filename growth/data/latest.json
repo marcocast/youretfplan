@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T16:38:17+00:00",
+ "generated_at": "2026-12-29T12:52:58+00:00",
  "range": {
-  "from": "2026-11-23",
-  "to": "2026-12-28"
+  "from": "2026-11-24",
+  "to": "2026-12-29"
  },
  "errors": [],
  "web_analytics": {
@@ -46,13 +46,8 @@
      "visits": 15
     },
     {
-     "requestPath": "/it/pensione-affitto-o-etf/",
-     "pageviews": 3,
-     "visits": 0
-    },
-    {
      "requestPath": "/it/",
-     "pageviews": 3,
+     "pageviews": 2,
      "visits": 0
     },
     {
@@ -69,7 +64,7 @@
     },
     {
      "refererHost": "www.youretfplan.com",
-     "pageviews": 5,
+     "pageviews": 1,
      "visits": 0
     },
     {
@@ -95,11 +90,6 @@
      "visits": 4
     },
     {
-     "countryName": "FR",
-     "pageviews": 4,
-     "visits": 0
-    },
-    {
      "countryName": "IT",
      "pageviews": 2,
      "visits": 1
@@ -120,11 +110,6 @@
      "deviceType": "desktop",
      "pageviews": 15,
      "visits": 13
-    },
-    {
-     "deviceType": "tablet",
-     "pageviews": 4,
-     "visits": 0
     },
     {
      "deviceType": "mobile",
@@ -427,21 +412,7 @@
     "step": "active",
     "lang": "it",
     "device": "mobile",
-    "source": "internal",
-    "n": 1
-   },
-   {
-    "step": "active",
-    "lang": "it",
-    "device": "mobile",
     "source": "search:google.com",
-    "n": 1
-   },
-   {
-    "step": "calc_seen",
-    "lang": "it",
-    "device": "mobile",
-    "source": "direct",
     "n": 1
    },
    {
@@ -470,27 +441,6 @@
     "lang": "it",
     "device": "mobile",
     "source": "search:google.com",
-    "n": 1
-   },
-   {
-    "step": "sc_retire_active",
-    "lang": "it",
-    "device": "mobile",
-    "source": "internal",
-    "n": 1
-   },
-   {
-    "step": "sc_retire_view",
-    "lang": "it",
-    "device": "mobile",
-    "source": "internal",
-    "n": 1
-   },
-   {
-    "step": "view",
-    "lang": "it",
-    "device": "mobile",
-    "source": "direct",
     "n": 1
    }
   ],
