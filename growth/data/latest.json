@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T14:59:36+00:00",
+ "generated_at": "2026-12-30T12:03:18+00:00",
  "range": {
-  "from": "2026-11-24",
-  "to": "2026-12-29"
+  "from": "2026-11-25",
+  "to": "2026-12-30"
  },
  "errors": [],
  "web_analytics": {
@@ -42,8 +42,8 @@
    "pages": [
     {
      "requestPath": "/",
-     "pageviews": 15,
-     "visits": 15
+     "pageviews": 14,
+     "visits": 14
     },
     {
      "requestPath": "/it/",
@@ -64,8 +64,8 @@
    "referrers": [
     {
      "refererHost": "",
-     "pageviews": 15,
-     "visits": 15
+     "pageviews": 14,
+     "visits": 14
     },
     {
      "refererHost": "www.google.com",
@@ -90,14 +90,14 @@
      "visits": 11
     },
     {
-     "countryName": "CN",
-     "pageviews": 4,
-     "visits": 4
-    },
-    {
      "countryName": "IT",
      "pageviews": 2,
      "visits": 1
+    },
+    {
+     "countryName": "CN",
+     "pageviews": 2,
+     "visits": 2
     },
     {
      "countryName": "GB",
@@ -108,13 +108,18 @@
      "countryName": "ES",
      "pageviews": 1,
      "visits": 0
+    },
+    {
+     "countryName": "CA",
+     "pageviews": 1,
+     "visits": 1
     }
    ],
    "devices": [
     {
      "deviceType": "desktop",
-     "pageviews": 16,
-     "visits": 14
+     "pageviews": 15,
+     "visits": 13
     },
     {
      "deviceType": "mobile",
