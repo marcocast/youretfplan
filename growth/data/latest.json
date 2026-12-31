@@ -1,17 +1,12 @@
 {
- "generated_at": "2026-12-30T14:18:11+00:00",
+ "generated_at": "2026-12-31T12:33:26+00:00",
  "range": {
-  "from": "2026-11-25",
-  "to": "2026-12-30"
+  "from": "2026-11-26",
+  "to": "2026-12-31"
  },
  "errors": [],
  "web_analytics": {
   "by_day": [
-   {
-    "date": "2026-11-25",
-    "pageviews": 20,
-    "visits": 20
-   },
    {
     "date": "2026-12-01",
     "pageviews": 10,
@@ -42,18 +37,13 @@
    "pages": [
     {
      "requestPath": "/",
-     "pageviews": 14,
-     "visits": 14
+     "pageviews": 13,
+     "visits": 13
     },
     {
      "requestPath": "/it/",
-     "pageviews": 2,
-     "visits": 0
-    },
-    {
-     "requestPath": "/it/affittare-o-vendere-casa-etf/",
      "pageviews": 1,
-     "visits": 1
+     "visits": 0
     },
     {
      "requestPath": "/buy-to-let-vs-etf/",
@@ -64,23 +54,18 @@
    "referrers": [
     {
      "refererHost": "",
-     "pageviews": 14,
-     "visits": 14
-    },
-    {
-     "refererHost": "www.google.com",
-     "pageviews": 2,
-     "visits": 2
-    },
-    {
-     "refererHost": "www.youretfplan.com",
-     "pageviews": 1,
-     "visits": 0
+     "pageviews": 13,
+     "visits": 13
     },
     {
      "refererHost": "youretfplan.com",
      "pageviews": 1,
      "visits": 0
+    },
+    {
+     "refererHost": "www.google.com",
+     "pageviews": 1,
+     "visits": 1
     }
    ],
    "countries": [
@@ -90,14 +75,9 @@
      "visits": 11
     },
     {
-     "countryName": "IT",
-     "pageviews": 2,
+     "countryName": "NL",
+     "pageviews": 1,
      "visits": 1
-    },
-    {
-     "countryName": "CN",
-     "pageviews": 2,
-     "visits": 2
     },
     {
      "countryName": "GB",
@@ -118,13 +98,13 @@
    "devices": [
     {
      "deviceType": "desktop",
-     "pageviews": 15,
-     "visits": 13
+     "pageviews": 13,
+     "visits": 12
     },
     {
      "deviceType": "mobile",
-     "pageviews": 3,
-     "visits": 3
+     "pageviews": 2,
+     "visits": 2
     }
    ]
   }
@@ -132,20 +112,6 @@
  "funnel": {
   "note": "Counts are unique visitors per day per step. Monthly figures sum daily uniques, so a person active on 3 days counts 3 times.",
   "by_day": [
-   {
-    "day": "2026-11-25",
-    "view": 1,
-    "hook": 0,
-    "plan": 0,
-    "calc_seen": 0,
-    "active": 0,
-    "explore": 0,
-    "start_seen": 0,
-    "faq": 0,
-    "bottom": 0,
-    "feedback": 0,
-    "share": 0
-   },
    {
     "day": "2026-11-29",
     "view": 1,
@@ -414,20 +380,6 @@
     "n": 5
    },
    {
-    "step": "calc_seen",
-    "lang": "it",
-    "device": "desktop",
-    "source": "direct",
-    "n": 2
-   },
-   {
-    "step": "view",
-    "lang": "it",
-    "device": "desktop",
-    "source": "direct",
-    "n": 2
-   },
-   {
     "step": "active",
     "lang": "en",
     "device": "desktop",
@@ -442,10 +394,10 @@
     "n": 1
    },
    {
-    "step": "active",
+    "step": "calc_seen",
     "lang": "it",
-    "device": "mobile",
-    "source": "search:google.com",
+    "device": "desktop",
+    "source": "direct",
     "n": 1
    },
    {
@@ -477,17 +429,10 @@
     "n": 1
    },
    {
-    "step": "sc_own_active",
+    "step": "view",
     "lang": "it",
-    "device": "mobile",
-    "source": "search:google.com",
-    "n": 1
-   },
-   {
-    "step": "sc_own_view",
-    "lang": "it",
-    "device": "mobile",
-    "source": "search:google.com",
+    "device": "desktop",
+    "source": "direct",
     "n": 1
    }
   ],
