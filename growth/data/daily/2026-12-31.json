@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:33:26+00:00",
+ "generated_at": "2026-12-31T14:30:51+00:00",
  "range": {
   "from": "2026-11-26",
   "to": "2026-12-31"
@@ -9,28 +9,8 @@
   "by_day": [
    {
     "date": "2026-12-01",
-    "pageviews": 10,
-    "visits": 10
-   },
-   {
-    "date": "2026-12-03",
-    "pageviews": 10,
-    "visits": 0
-   },
-   {
-    "date": "2026-12-15",
-    "pageviews": 10,
-    "visits": 10
-   },
-   {
-    "date": "2026-12-23",
-    "pageviews": 10,
-    "visits": 10
-   },
-   {
-    "date": "2026-12-28",
-    "pageviews": 20,
-    "visits": 20
+    "pageviews": 100,
+    "visits": 100
    }
   ],
   "last_7_days": {
@@ -54,18 +34,8 @@
    "referrers": [
     {
      "refererHost": "",
-     "pageviews": 13,
-     "visits": 13
-    },
-    {
-     "refererHost": "youretfplan.com",
-     "pageviews": 1,
-     "visits": 0
-    },
-    {
-     "refererHost": "www.google.com",
-     "pageviews": 1,
-     "visits": 1
+     "pageviews": 20,
+     "visits": 20
     }
    ],
    "countries": [
