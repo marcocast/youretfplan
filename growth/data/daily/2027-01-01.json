@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:00:12+00:00",
+ "generated_at": "2027-01-01T14:57:06+00:00",
  "range": {
   "from": "2026-11-27",
   "to": "2027-01-01"
@@ -9,20 +9,97 @@
   "by_day": [
    {
     "date": "2026-12-01",
-    "pageviews": 100,
-    "visits": 100
+    "pageviews": 10,
+    "visits": 10
+   },
+   {
+    "date": "2026-12-03",
+    "pageviews": 10,
+    "visits": 0
+   },
+   {
+    "date": "2026-12-15",
+    "pageviews": 10,
+    "visits": 10
+   },
+   {
+    "date": "2026-12-23",
+    "pageviews": 10,
+    "visits": 10
+   },
+   {
+    "date": "2026-12-28",
+    "pageviews": 20,
+    "visits": 20
    }
   ],
   "last_7_days": {
-   "pages": [],
+   "pages": [
+    {
+     "requestPath": "/",
+     "pageviews": 14,
+     "visits": 14
+    },
+    {
+     "requestPath": "/it/",
+     "pageviews": 1,
+     "visits": 0
+    },
+    {
+     "requestPath": "/buy-to-let-vs-etf/",
+     "pageviews": 1,
+     "visits": 1
+    }
+   ],
    "referrers": [
     {
      "refererHost": "",
-     "pageviews": 20,
-     "visits": 20
+     "pageviews": 14,
+     "visits": 14
+    },
+    {
+     "refererHost": "youretfplan.com",
+     "pageviews": 1,
+     "visits": 0
+    },
+    {
+     "refererHost": "www.google.com",
+     "pageviews": 1,
+     "visits": 1
     }
    ],
-   "countries": [],
+   "countries": [
+    {
+     "countryName": "US",
+     "pageviews": 11,
+     "visits": 11
+    },
+    {
+     "countryName": "NL",
+     "pageviews": 1,
+     "visits": 1
+    },
+    {
+     "countryName": "GB",
+     "pageviews": 1,
+     "visits": 1
+    },
+    {
+     "countryName": "ES",
+     "pageviews": 1,
+     "visits": 0
+    },
+    {
+     "countryName": "DE",
+     "pageviews": 1,
+     "visits": 1
+    },
+    {
+     "countryName": "CA",
+     "pageviews": 1,
+     "visits": 1
+    }
+   ],
    "devices": [
     {
      "deviceType": "desktop",
