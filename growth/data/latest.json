@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T14:30:51+00:00",
+ "generated_at": "2027-01-01T13:00:12+00:00",
  "range": {
-  "from": "2026-11-26",
-  "to": "2026-12-31"
+  "from": "2026-11-27",
+  "to": "2027-01-01"
  },
  "errors": [],
  "web_analytics": {
@@ -14,23 +14,7 @@
    }
   ],
   "last_7_days": {
-   "pages": [
-    {
-     "requestPath": "/",
-     "pageviews": 13,
-     "visits": 13
-    },
-    {
-     "requestPath": "/it/",
-     "pageviews": 1,
-     "visits": 0
-    },
-    {
-     "requestPath": "/buy-to-let-vs-etf/",
-     "pageviews": 1,
-     "visits": 1
-    }
-   ],
+   "pages": [],
    "referrers": [
     {
      "refererHost": "",
@@ -38,38 +22,12 @@
      "visits": 20
     }
    ],
-   "countries": [
-    {
-     "countryName": "US",
-     "pageviews": 11,
-     "visits": 11
-    },
-    {
-     "countryName": "NL",
-     "pageviews": 1,
-     "visits": 1
-    },
-    {
-     "countryName": "GB",
-     "pageviews": 1,
-     "visits": 1
-    },
-    {
-     "countryName": "ES",
-     "pageviews": 1,
-     "visits": 0
-    },
-    {
-     "countryName": "CA",
-     "pageviews": 1,
-     "visits": 1
-    }
-   ],
+   "countries": [],
    "devices": [
     {
      "deviceType": "desktop",
-     "pageviews": 13,
-     "visits": 12
+     "pageviews": 14,
+     "visits": 13
     },
     {
      "deviceType": "mobile",
