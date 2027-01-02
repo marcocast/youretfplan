@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T14:57:06+00:00",
+ "generated_at": "2027-01-02T11:38:55+00:00",
  "range": {
-  "from": "2026-11-27",
-  "to": "2027-01-01"
+  "from": "2026-11-28",
+  "to": "2027-01-02"
  },
  "errors": [],
  "web_analytics": {
@@ -41,11 +41,6 @@
      "visits": 14
     },
     {
-     "requestPath": "/it/",
-     "pageviews": 1,
-     "visits": 0
-    },
-    {
      "requestPath": "/buy-to-let-vs-etf/",
      "pageviews": 1,
      "visits": 1
@@ -56,11 +51,6 @@
      "refererHost": "",
      "pageviews": 14,
      "visits": 14
-    },
-    {
-     "refererHost": "youretfplan.com",
-     "pageviews": 1,
-     "visits": 0
     },
     {
      "refererHost": "www.google.com",
@@ -85,11 +75,6 @@
      "visits": 1
     },
     {
-     "countryName": "ES",
-     "pageviews": 1,
-     "visits": 0
-    },
-    {
      "countryName": "DE",
      "pageviews": 1,
      "visits": 1
@@ -103,7 +88,7 @@
    "devices": [
     {
      "deviceType": "desktop",
-     "pageviews": 14,
+     "pageviews": 13,
      "visits": 13
     },
     {
@@ -392,34 +377,6 @@
     "n": 1
    },
    {
-    "step": "active",
-    "lang": "it",
-    "device": "desktop",
-    "source": "direct",
-    "n": 1
-   },
-   {
-    "step": "calc_seen",
-    "lang": "it",
-    "device": "desktop",
-    "source": "direct",
-    "n": 1
-   },
-   {
-    "step": "hook",
-    "lang": "it",
-    "device": "desktop",
-    "source": "direct",
-    "n": 1
-   },
-   {
-    "step": "plan",
-    "lang": "it",
-    "device": "desktop",
-    "source": "direct",
-    "n": 1
-   },
-   {
     "step": "sc_let_active",
     "lang": "en",
     "device": "desktop",
@@ -431,13 +388,6 @@
     "lang": "en",
     "device": "desktop",
     "source": "search:google.com",
-    "n": 1
-   },
-   {
-    "step": "view",
-    "lang": "it",
-    "device": "desktop",
-    "source": "direct",
     "n": 1
    }
   ],
